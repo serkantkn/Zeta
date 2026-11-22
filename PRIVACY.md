@@ -1,6 +1,6 @@
 # Zeta — Gizlilik Politikası
 
-Son güncelleme: 8 Kasım 2026 · Sürüm 1.11
+Son güncelleme: 22 Kasım 2026 · Sürüm 1.15
 
 ## Kısaca
 
@@ -27,15 +27,15 @@ eder.
 | Takvim | Takvim hub'ı ve ajanda kutucuğu |
 | Fotoğraf, video, müzik, dosyalar | Fotoğraflar, Müzik ve Dosyalar hub'ları |
 | Kamera ve mikrofon | Kamera hub'ı, sesli not, klavyedeki sesle yazma |
-| Bildirimler | Canlı kutucuklardaki bildirim sayıları ve önizlemeler |
-| Yüklü uygulamalar ve kullanım istatistikleri | Uygulama listesi, en çok kullanılanlar |
+| Bildirimler | Canlı kutucuklardaki bildirim sayıları ve önizlemeler; açık olanlar ekranında kartlardaki bildirim sayıları ve çalan uygulamanın kartındaki oynat/duraklat ve sonraki düğmeleri (Android'in çalan medya oturumlarından). "Tümünü kapat" müzik çalan ya da araması veya yol tarifi süren bir uygulamayı kapatmasın diye bildirimlerin yalnızca sürüp sürmediğine ve türüne bakılır. Hiçbiri kaydedilmez. |
+| Yüklü uygulamalar ve kullanım istatistikleri | Uygulama listesi, en çok kullanılanlar. Kullanım erişimi verirseniz (yalnızca ayarlardan ya da açık olanlar ekranındaki bir düğmeden, Android'in kendi sayfasında): açık olanlar ekranında son üç günde kullandığınız uygulamalar ve en çok kullandığınız beş uygulama; açarsanız (kapalı gelir) başlangıçta Geri'ye basınca en son çıktığınız uygulamaya dönmek. Uygulamaların yalnızca adı ve ne zaman, ne kadar kullanıldığı okunur. |
 | Klavye ile yazdıklarınız | Kelime tahmini ve düzeltme |
 | Hassas konum *(isteğe bağlı)* | Yalnızca ayarlar → bağlantılar'da bağlı olduğunuz Wi-Fi ağının adını göstermek için: Android ağ adını yalnızca bu izni olan uygulamalara verir. Konumunuz bu izinle okunmaz; hava durumu yuvarlanmış, yaklaşık konumu kullanır. Tarayıcıda konum izni verdiğiniz siteler, her tarayıcıda olduğu gibi, konumu hassas olarak alabilir. |
 | Yakındaki cihazlar *(isteğe bağlı)* | Yalnızca şu an bağlı Bluetooth cihazlarının adlarını ayarlar → bağlantılar'da, adlarını ve pil düzeylerini de pil widget'ında göstermek için. Cihaz aranmaz, eşleştirilmez, bağlanılmaz; bu bilgiler telefondan çıkmaz. |
 | Fiziksel etkinlik *(isteğe bağlı)* | Yalnızca başlangıçtaki adım widget'ı için: telefonun adım sayacından bugünkü adım sayısı okunur. Sayı ve günü telefonda saklanır, hiçbir yere gönderilmez; başka bir etkinlik bilgisi okunmaz. |
 | TV listeleri *(isteğe bağlı, yalnızca televizyonda)* | Yalnızca televizyonda ana ekranın, öteki uygulamalarda yarım bıraktıklarınızı ve o uygulamaların öneri satırlarını göstermesi için: uygulamaların televizyonun kendi listelerine yazdıkları (adı, bölümü, nerede kaldığınız, en son ne zaman izlediğiniz, resminin adresi, neyin açılacağı ve satırın adı) okunur. Başlangıç ekranında bir kez, ne için olduğu anlatılarak sorulur; sonra ayarlar → sistem'den verilir. Okunanlar televizyonda kalır, hiçbir yere gönderilmez. Telefonda istenmez. |
-| Açık uygulamalar *(isteğe bağlı, Shizuku ile)* | Yalnızca açık olanlar ekranının telefonun öteki açık uygulamalarını da göstermesi için: Shizuku'yu kurup Zeta'nın kullanmasına izin verirseniz Android'in son uygulamalar listesi (hangi uygulamalar açık) ve sistemin her birinden sakladığı küçük ekran görüntüsü okunur; oradan kapattığınız uygulama listeden çıkarılır. Görüntüler yalnızca o ekran açıkken bellekte durur; kaydedilmez, hiçbir yere gönderilmez. |
-| Erişilebilirlik servisi *(isteğe bağlı)* | Ayarlardan açarsanız: ses tuşlarını Zeta'nın ses çubuğu için; eylem merkezi açıksa durum çubuğunun yerini pencerelerin türünden ve Android bildirim panelinin açıldığını sistem arayüzünün pencere adından anlamak için; "son uygulamalar yerine" seçiliyse öne gelen pencerenin yalnızca uygulama ve sınıf adını görmek için kullanılır. Diğer uygulamaların ekranındaki yazılar okunmaz, hiçbir şey kaydedilmez, gönderilmez. |
+| Açık uygulamalar *(isteğe bağlı, sistem erişimiyle)* | Yalnızca açık olanlar ekranının telefonun öteki açık uygulamalarını da göstermesi için: Zeta'ya sistem erişimi verirseniz (Shizuku'yu kurup Zeta'nın kullanmasına izin vererek ya da Android 12 ve sonrasında kablosuz hata ayıklamayla, aşağıda) Android'in son uygulamalar listesi (hangi uygulamalar açık) ve sistemin her birinden sakladığı küçük ekran görüntüsü okunur; oradan kapattığınız uygulama listeden çıkarılır, "zorla durdur" dediğiniz (önce sorulur) durdurulur. Ayarlardan "bellek kullanımı"nı açarsanız her açık uygulamanın tuttuğu bellek de okunur. Görüntüler yalnızca o ekran açıkken bellekte durur; bir kartta "resmi kaydet" demedikçe kaydedilmez (derseniz galeriye, Pictures/Zeta klasörüne yazılır) ve "resmi paylaş" ile gönderdiğiniz yer dışında hiçbir yere gitmez. "Açık tut" dediğiniz kartların yalnızca adı uygulamanın ayarlarında saklanır. |
+| Erişilebilirlik servisi *(isteğe bağlı)* | Ayarlardan açarsanız: ses tuşlarını Zeta'nın ses çubuğu için; eylem merkezi açıksa durum çubuğunun yerini pencerelerin türünden ve Android bildirim panelinin açıldığını sistem arayüzünün pencere adından anlamak için; eylem merkezi ekrandayken öne gelen pencerenin yalnızca uygulama ve sınıf adından ana ekranın ya da son uygulamalar ekranının geldiğini anlayıp eylem merkezini kapatmak için; "son uygulamalar yerine" seçiliyse öne gelen pencerenin yalnızca uygulama ve sınıf adını görmek ve son uygulamalar tuşunu yakalamak için; eylem merkezi açıkken Geri tuşunu onu kapatmak için; bağlı bir klavyede Alt+Tab'ı (Alt basılıyken Tab, Shift+Tab ve Esc) Zeta'nın açık olanlar ekranı için kullanılır. Başka hiçbir tuşa bakılmaz, yazdıklarınız görülmez. Diğer uygulamaların ekranındaki yazılar okunmaz, hiçbir şey kaydedilmez, gönderilmez. |
 | Sesli okuma | Bir notu, haberi ya da web sayfasını sesli okuttuğunuzda metin telefonunuzda seçili metin okuma motoruna verilir; Zeta onu başka bir yere göndermez. Motorun metinle ne yaptığı kendi koşullarına bağlıdır. |
 
 Klavye hakkında ayrıca: **şifre alanlarında hiçbir şey öğrenilmez**, uygulamanın "bunu
@@ -94,6 +94,15 @@ yere bildirmez. Engelleme açıksa, sayfaların reklam ve izleyici sunucularına
 
 **Televizyonda öteki uygulamaların resimleri — o uygulamaların verdiği adresler**
 Yalnızca TV listelerini okumaya izin verdiyseniz. Ana ekranda öteki uygulamaların satırları gösterilirken her birinin resmi, uygulamanın listeye yazdığı adresten (çoğunlukla uygulamanın kendi sunucusundan) istenir. Yalnızca resim istenir; sizinle ilgili hiçbir şey gönderilmez.
+
+## Kablosuz hata ayıklama ile sistem erişimi
+
+*(isteğe bağlı, Android 12 ve sonrası)* Zeta'ya Shizuku olmadan sistem erişimi vermek isterseniz, Zeta telefonunuzun kendi kablosuz hata ayıklamasıyla bir bilgisayarın yaptığı gibi eşleşir. Bunu siz başlatırsınız: geliştirici seçeneklerini ve kablosuz hata ayıklamayı açar, Android'in gösterdiği eşleme kodunu Zeta'nın bildirimine yazarsınız.
+
+- **Yalnızca bu telefonda kalır.** Zeta telefonun hata ayıklama hizmetini yerel ağdaki mDNS duyurularından bulur, ama yalnızca telefonun kendi adresindekini alır ve ona telefonun içinden (127.0.0.1) bağlanır. Başka bir cihaza bağlanmaz, ağa hiçbir şey göndermez.
+- **Anahtar.** Eşleme için telefonda bir RSA anahtarı oluşturulur; Zeta'nın yedeklenmeyen özel alanında, Android Keystore'daki bir anahtarla AES-GCM ile şifreli durur ve telefondan çıkmaz. Android onu eşlenen cihazlar listesinde Zeta adıyla gösterir.
+- **Ne yapılır.** Bağlantı yalnızca Zeta'nın kendi yardımcı sürecini başlatmak için kullanılır: Android'in kabuk kullanıcısı olarak çalışan, hiçbir bağlantı noktası dinlemeyen ve yalnızca Zeta'ya yanıt veren bir süreç. Yaptığı işler Shizuku ile yapılanların aynısıdır (açık uygulamalar, eylem merkezindeki anahtarlar, uygulama ayarları, Zeta'nın bildirim kartı kullanılırken telefonun kendi açılır bildirim kartının kapatılması) ve her biri sizin bir dokunuşunuzla olur.
+- **Ne zaman biter.** Süreç telefon yeniden başlayınca, geliştirici seçenekleri kapanınca, Zeta kaldırılınca ya da ayarlar → cihaz → sistem erişimi'nde "eşlemeyi unut" denince sona erer; "eşlemeyi unut" anahtarı da siler. Kablosuz hata ayıklama açıksa Zeta süreci yeniden başlatır. Eşlemeyi Android'in listesinden kaldırırsanız Zeta bunu kablosuz hata ayıklama bir sonraki açıldığında görür ve süreci bitirir.
 
 ## Telefon ile televizyon arasında (telefon bağlantısı)
 
@@ -159,6 +168,7 @@ Her şey uygulamanın kendi özel alanında, telefonunuzda durur.
   kilitli notun içeriği okunamaz.
 - **Gezinme geçmişi ve indirmeler**: ayrı bir dosyada, yedekleme dışında.
 - **Okuma listesi, çevrimdışı kopyaları ve videoların kaldığınız yerleri**: ayrı dosyalarda, yedekleme dışında.
+- **Kablosuz hata ayıklama anahtarı**: yedeklenmeyen alanda, AES-GCM ile, anahtarı Android Keystore'da. Telefondan çıkmaz.
 
 ## Yedekleme
 
@@ -166,7 +176,7 @@ Android'in yedekleme ve yeni telefona aktarma özelliği açıksa, uygulamanın 
 ayarları ve başlangıç ekranı düzeni** yedeklenir. Şunlar bilerek dışarıda bırakılmıştır ve
 telefondan çıkmaz: e-posta hesapları ve önbelleği, notlar ve ekleri, klavyenin öğrendiği
 kelimeler ve pano geçmişi, bulut hesapları, takvim kayıtları, gezinme geçmişi, okuma listesi, videoların kaldığınız
-yerleri, konum tercihi, şifre kasası.
+yerleri, konum tercihi, şifre kasası, kablosuz hata ayıklama anahtarı.
 
 **Pro denemesi.** 10 günlük denemeyi başlattığınızda, başladığı an (bir tarih, başka hiçbir şey)
 uygulamanın ayarlarında, Google Play hizmetlerinin Block Store alanında ve gün olarak, Android'in

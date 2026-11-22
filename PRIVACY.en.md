@@ -1,6 +1,6 @@
 # Zeta — Privacy Policy
 
-Last updated: 8 November 2026 · Version 1.11
+Last updated: 22 November 2026 · Version 1.15
 
 ## In short
 
@@ -26,15 +26,15 @@ that needs it is used; refuse one and that part stops working, the rest carries 
 | Calendar | The Calendar hub and the agenda tile |
 | Photos, video, music, files | The Pictures, Music and Files hubs |
 | Camera and microphone | The Camera hub, voice notes, dictation in the keyboard |
-| Notifications | Counts and previews on live tiles |
-| Installed apps and usage stats | The app list, and which apps you use most |
+| Notifications | Counts and previews on live tiles; on the screen of what is open, the counts on the cards and play/pause and next on the card of the app that is playing (from Android's media sessions). So that "close all" leaves open an app playing music or in a call or on a route, only whether its notices are ongoing, and of what kind, is looked at. None of it is kept. |
+| Installed apps and usage stats | The app list, and which apps you use most. If you give usage access (only from settings or a button on the screen of what is open, on Android's own page): on the screen of what is open, the apps you used over the last three days and the five you use most; and if you turn it on (it comes off), Back on Start takes you to the app you just left. Only the apps' names and when and for how long they were used are read. |
 | What you type on the keyboard | Word prediction and correction |
 | Precise location *(optional)* | Only to show the name of the Wi-Fi network you are on, in settings → connections: Android gives a network's name only to apps holding this. Your position is not read with it; the weather uses a rounded, approximate one. A website you allow location in the browser may get it precisely, as in any browser. |
 | Nearby devices *(optional)* | Only to show the Bluetooth devices connected now: their names in settings → connections, and their names and battery levels on the battery widget. Nothing is scanned for, paired or connected, and none of it leaves the phone. |
 | Physical activity *(optional)* | Only for the steps widget on Start: today's step count is read from the phone's step counter. The count and its day are kept on the phone and sent nowhere; no other activity data is read. |
 | TV listings *(optional, on a TV only)* | Only so that Start on a TV can show what you left part way in your other apps and the rows of picks those apps keep: what the apps wrote to the TV's own listings (the name, the episode, where you stopped, when you last watched it, the address of its picture, what opens it and the name of the row) is read. It is asked for once on Start, saying what it is for, and can be given later in settings → system. What is read stays on the TV and is sent nowhere. It is never asked for on a phone. |
-| Open apps *(optional, through Shizuku)* | Only so that the screen of what is open can show the phone's other open apps too: if you install Shizuku and let Zeta use it, Android's list of recent apps (which apps are open) and the small screenshot the system keeps of each are read; an app you close there is taken off the list. The pictures stay in memory only while that screen is open; they are not saved and are sent nowhere. |
-| Accessibility service *(optional)* | If you turn it on in settings: to see the volume keys for Zeta's volume bar; with the action center on, to find the status bar from the kind of windows on screen and to tell that Android's notification shade has opened from the system interface's window name; with "in place of recents" chosen, to see only the app and class name of the window that comes forward. The text of other apps' screens is not read; nothing is kept or sent. |
+| Open apps *(optional, through system access)* | Only so that the screen of what is open can show the phone's other open apps too: if you give Zeta system access (by installing Shizuku and letting Zeta use it, or on Android 12 and later through wireless debugging, below), Android's list of recent apps (which apps are open) and the small screenshot the system keeps of each are read; an app you close there is taken off the list, and one you "force stop" (you are asked first) is stopped. If you turn on "memory in use" in settings, the memory each open app holds is read too. The pictures stay in memory only while that screen is open; they are not saved unless you choose "save picture" on a card (then into the gallery, in Pictures/Zeta), and go nowhere but where you send them with "share picture". Of the cards you "keep open", only their names are kept, in the app's settings. |
+| Accessibility service *(optional)* | If you turn it on in settings: to see the volume keys for Zeta's volume bar; with the action center on, to find the status bar from the kind of windows on screen and to tell that Android's notification shade has opened from the system interface's window name; while the action center is out, to tell the home screen or the recent apps screen coming forward from only the app and class name of its window, and put the action center away; with "in place of recents" chosen, to see only the app and class name of the window that comes forward and to catch the recent apps key; while the action center is out, Back, to put it away; on a connected keyboard, Alt+Tab (Tab, Shift+Tab and Esc while Alt is held) for Zeta's screen of what is open. No other key is looked at, and what you type is not seen. The text of other apps' screens is not read; nothing is kept or sent. |
 | Reading aloud | When you have a note, a news story or a web page read aloud, its text is given to the text-to-speech engine chosen on your phone; Zeta sends it nowhere else. What the engine does with it is up to its own terms. |
 
 About the keyboard in particular: **nothing is learned from password fields**, the "do not
@@ -92,6 +92,15 @@ report anywhere. With blocking on, the requests pages make to advertising and tr
 
 **Other apps' pictures on a TV — the addresses those apps gave**
 Only if you let the TV's listings be read. When Start shows other apps' rows, each one's picture is asked of the address its app wrote to the listings (usually the app's own server). Only the picture is asked for; nothing about you is sent.
+
+## System access through wireless debugging
+
+*(optional, Android 12 and later)* If you want to give Zeta system access without Shizuku, Zeta pairs with your phone's own wireless debugging, as a computer would. You start it: you turn on developer options and wireless debugging, and type the pairing code Android shows into Zeta's notification.
+
+- **It stays on this phone.** Zeta finds the phone's debugging service from the mDNS announcements on the local network, but takes only the one at the phone's own address and connects to it from inside the phone (127.0.0.1). It connects to no other device and sends nothing over the network.
+- **The key.** Pairing makes an RSA key on the phone. It is kept in Zeta's private storage that is never backed up, encrypted with AES-GCM under a key held by the Android Keystore, and never leaves the phone. Android lists it among its paired devices under Zeta's name.
+- **What it does.** The connection is used only to start Zeta's own helper process: one that runs as Android's shell user, listens on no port and answers Zeta alone. What it does is what is done through Shizuku (the open apps, the action center's switches, the apps' settings, turning the phone's own notification pop-up off while Zeta's card is used), each at a touch of yours.
+- **When it ends.** The process ends when the phone restarts, when developer options are turned off, when Zeta is removed, or when you choose "forget pairing" in settings › device › system access, which also deletes the key. With wireless debugging on, Zeta starts it again. If you remove the pairing from Android's list, Zeta sees it the next time wireless debugging is on, and ends the process.
 
 ## Between your phone and your TV (the phone link)
 
@@ -156,6 +165,7 @@ All of it stays in the app's own private storage, on your phone.
   a locked note cannot be read.
 - **Browsing history and downloads**: in a file of their own, excluded from backup.
 - **The reading list, its offline copies and where you left each video**: in files of their own, excluded from backup.
+- **The wireless debugging key**: in storage that is never backed up, AES-GCM under a key held by the Android Keystore. It never leaves the phone.
 
 ## Backup
 
@@ -163,7 +173,7 @@ If Android's backup and device-transfer are on, the app's **appearance settings 
 screen layout** are included. These are deliberately excluded and never leave the phone:
 email accounts and cached messages, notes and their attachments, the keyboard's learned words
 and clipboard history, cloud accounts, calendar entries, browsing history, the reading list, where you
-left each video, the location you watch the weather for, and the password vault.
+left each video, the location you watch the weather for, the password vault and the wireless debugging key.
 
 **The Pro trial.** When you start the 10-day trial, the moment it began (a date, nothing else) is kept
 in the app's settings, in Google Play services' Block Store and, as a day, in the component settings

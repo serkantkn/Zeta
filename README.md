@@ -57,21 +57,23 @@ telefonlarında çalışıyor — ve hiçbir şeyi hiçbir yere göndermiyor.
   karosu ayı gösterir.
 - **Her şey sabitlenir.** Uygulama, kişi, konuşma, albüm, plak, not, web sayfası.
 - **Karo başına kişiselleştirme** *(Pro)*. Renk, ad, simge (Mozaik glifleri, ikon paketi ya da kendi resmin),
-  simge boyutu, karoyu dolduran resim, animasyon, bildirim, şeffaflık ve yazı rengi — hepsi tek karo için,
-  tek dokunuşla sıfırlanabilir.
+  simge boyutu ya da karoya kenardan kenara sığan simge, karoyu dolduran resim, animasyon, canlı içeriği kapatma, bildirim,
+  şeffaflık (tek dokunuşla saydam) ve yazı rengi — hepsi tek karo için, karonun hareketli önizlemesiyle ve boyutuyla aynı
+  sayfada, uygulama listesinden de açılır (sabitlenmemiş bir uygulamanınki, sabitlenince karosunda); tek dokunuşla sıfırlanabilir.
 - **Hub yerine uygulama.** İstersen "internet" karosu Chrome'u açsın; her hub istediğin uygulamaya yönlendirilebilir.
 - **Dört düzen.** Mozaik (canlı karolar), Aura (dev yazılı hub listesi), tablette Panorama (yatay pano) ya da
   **Paper** *(Pro)*: Mozaik, renkli bir e-kitap okuyucu gibi. Düz bir sayfa (kâğıt, beyaz, sepya, gri ya da siyah
   zeminde beyaz mürekkeple gece), Literata yazı tipinde mürekkep yazı, yumuşak renkli ve ince çerçeveli karolar;
   animasyon yok, hiçbir şey parmağı izlemez: e-kitap okuyucudaki gibi kaydırınca ya da alttaki oklarla bir
-  seferde tam bir sayfa çevrilir, altta "2 / 7" sayfa sayısı durur, istersen ses tuşları da sayfa çevirir;
+  seferde tam bir sayfa çevrilir, altta "2 / 7" sayfa sayısı durur;
   dokunulan şey bir an mürekkebe döner. Sayfa değişince ekran e-mürekkep gibi
   kısa bir siyah-beyaz çakmayla yenilenir (her sayfada, 6 sayfada bir ya da hiç); istersen önceki sayfanın soluk izi
   bir an kalır. Tablette başlangıç çift sayfadır: solda karolar, sağda bugün, son açılanlar ve çalan şarkı. Tüm
   hub'lar, diyaloglar, eylem merkezi, ses çubuğu, bildirim şeridi ve klavye de Paper'a göre giyinir.
 - **Açık olanlar.** Home tuşuyla çıktığın hub arka planda kalır. Home'a çift basınca açık olanlar gelir: her
   hub ve uygulama ekran biçiminde bir kart, yan yana; dokun aç, çarpıyla ya da yukarı fırlatarak kapat
-  (istersen eskisi gibi alttaki şerit). Shizuku kuruluysa telefonun öteki açık uygulamaları da ekran
+  (istersen eskisi gibi alttaki şerit). Sistem erişimiyle - Shizuku ile ya da Android 12 ve sonrasında Zeta'nın
+  kablosuz hata ayıklamayla kendi kurduğu erişimle - telefonun öteki açık uygulamaları da ekran
   görüntüleriyle burada; deneysel olarak telefonun son uygulamalar ekranının yerine de geçer. İki parmakla
   yukarı çekince ekran bölünür.
 - **Hareket ayarları.** Açılış animasyonu (döner kapı, kayma, yakınlaşma, solma ya da hiç), her hareketin hızı,
@@ -321,7 +323,7 @@ Mozaik'in ayarlar dili: pivot başlıklar, ince kaydırıcılar, köşeli anahta
 
 - Zeta klavyesi ve tahmin çubuğu *(Pro)*
 - Ses çubuğundan bildirim şeridine kadar aynı arayüz *(Pro)*
-- Türkçe, İngilizce, Fransızca, Almanca, İspanyolca, İtalyanca ve Brezilya Portekizcesi (klavye de: tanıdık on tuşlu düzen; Türkçede ç, ğ, ı, ö, ş, ü basılı tutunca gelir, düz yazılınca da otomatik düzeltme koyar; Fransızca AZERTY, Almanca QWERTZ, İspanyolca ñ, Portekizce ç ile)
+- Türkçe, İngilizce, Fransızca, Almanca, İspanyolca, İtalyanca ve Brezilya Portekizcesi (klavye de: tanıdık on tuşlu düzen; Türkçede ç, ğ, ı, ö, ş, ü basılı tutunca gelir, düz yazılınca da otomatik düzeltme koyar; Fransızca AZERTY, Almanca QWERTZ, İspanyolca ñ, Portekizce ç ile; istenen dil PC düzeniyle de yazılır: o dilin bilgisayar klavyesindeki gibi rakam satırı, harf tuşları ve noktalama tuşlarıyla, shift tuşun üstündekini yazar)
 - Bölünmüş ekran: tablette dört, telefonda iki parmakla
 
 ## Ücretsiz ve Pro
@@ -399,6 +401,10 @@ uygulamanın ayarlar › hakkında sayfasında.
 Karo glifleri Microsoft'un [Fluent UI System Icons](https://github.com/microsoft/fluentui-system-icons) setinden
 (MIT).
 
+Kablosuz hata ayıklamayla eşleme Android'in [adb](https://android.googlesource.com/platform/packages/modules/adb/)
+eşleme protokolünü izler; SPAKE2'nin iki eğri noktası ve adımları [BoringSSL](https://boringssl.googlesource.com/boringssl/)'den
+alınmıştır (ikisi de Apache Lisansı 2.0).
+
 ---
 
 <a name="english"></a>
@@ -412,7 +418,7 @@ Start, messages, music and the TV all speak one language, and the phone link let
   people, conversations, albums, records, notes and web pages. Every live tile is laid out for every size, its
   count right beside its icon, and the wallpaper behind see-through tiles can be frosted. Every tile can be given its own colour, name,
   icon, picture, animation, transparency and ink, and reset with one tap. Any hub's tile can open another
-  app instead. Four layouts: Mosaic (live tiles), Aura (a list of hubs as huge words), Panorama on tablets, and **Paper** *(Pro)* - Mosaic as a colour e-reader: a plain page (paper, white, sepia, grey, or night's white ink on black), ink type in Literata, soft colours, no motion and nothing that follows the finger - as on an e-reader a swipe, the arrows at the foot or (if wanted) the volume keys turn a whole page at once, with a "2 / 7" page count at the foot - whatever is touched turning to ink for a moment, and the screen clearing with a short black-and-white flash as a page turns (every page, every six, or never), with faint traces of the page before if wanted; on a tablet Start is a spread, the tiles on the left and today, recent apps and what is playing on the right.
+  app instead. Four layouts: Mosaic (live tiles), Aura (a list of hubs as huge words), Panorama on tablets, and **Paper** *(Pro)* - Mosaic as a colour e-reader: a plain page (paper, white, sepia, grey, or night's white ink on black), ink type in Literata, soft colours, no motion and nothing that follows the finger - as on an e-reader a swipe or the arrows at the foot turn a whole page at once, with a "2 / 7" page count at the foot - whatever is touched turning to ink for a moment, and the screen clearing with a short black-and-white flash as a page turns (every page, every six, or never), with faint traces of the page before if wanted; on a tablet Start is a spread, the tiles on the left and today, recent apps and what is playing on the right.
 - **The Aura layout.** A list of hubs as words, each with a live line beneath it. In phone,
   people, messaging, music, videos and pictures the name touched flies up and becomes the hub's huge, bold title,
   which runs off the right edge, slides as the pages turn and goes back when touched; a conversation, a contact,
@@ -461,7 +467,8 @@ Start, messages, music and the TV all speak one language, and the phone link let
   Books (EPUBs a page at a time in its own reader, reading aloud, two pages side by side on a wide screen),
   Clock, Calendar, Weather, Calculator, Camera. Notes, news and web pages can be read aloud. Hubs left with
   Home keep running; a double press of Home shows everything open as full-screen cards side by side - with
-  Shizuku the phone's other open apps too, and, as an experiment, in place of the phone's own recents - and a
+  system access (Shizuku, or on Android 12 and later Zeta's own through wireless debugging) the phone's other open
+  apps too, and, as an experiment, in place of the phone's own recents - and a
   two-finger swipe splits the screen. On a tablet a hub
   has its headings down the left, what is open in a pane beside them, and a command bar.
 - **Internet and news.** Reading view offered beside the address where a page suits it, a reading list kept
@@ -511,4 +518,4 @@ Start, messages, music and the TV all speak one language, and the phone link let
 **Download** the APK from [Releases](https://github.com/serkantkn/Zeta/releases) (Android 9 or later; the
 same file runs on phones, tablets and Android TV / Google TV) and report bugs or ideas in
 [issues](https://github.com/serkantkn/Zeta/issues). Written in Kotlin, all of the UI in Jetpack Compose.
-**Zeta is closed source** and free to use; only [`hubkit/`](hubkit/) (ZetaHubKit) is open, under the Apache License 2.0. Tile glyphs are Microsoft's Fluent UI System Icons (MIT); the TV designs use the Selawik and Nunito typefaces and Paper uses Literata (SIL OFL 1.1). The keyboard's word lists are adapted from FrequencyWords (CC BY-SA 4.0) and Tatoeba (CC BY 2.0 FR). The offensive-word filter draws on LDNOOBW (CC BY 4.0).
+**Zeta is closed source** and free to use; only [`hubkit/`](hubkit/) (ZetaHubKit) is open, under the Apache License 2.0. Tile glyphs are Microsoft's Fluent UI System Icons (MIT); pairing with wireless debugging follows Android's adb pairing protocol, with SPAKE2's two curve points and steps from BoringSSL (both Apache 2.0); the TV designs use the Selawik and Nunito typefaces and Paper uses Literata (SIL OFL 1.1). The keyboard's word lists are adapted from FrequencyWords (CC BY-SA 4.0) and Tatoeba (CC BY 2.0 FR). The offensive-word filter draws on LDNOOBW (CC BY 4.0).

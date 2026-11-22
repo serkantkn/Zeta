@@ -4,6 +4,9 @@ coreKtx = "1.19.0"
 junit = "4.13.2"
 lifecycleRuntimeKtx = "2.11.0"
 activityCompose = "1.13.0"
+# 1.0.0 (what activity 1.13.0 brings) throws ConcurrentModificationException when a hub's own Back
+# dispatcher is thrown away with more than one handler still on it - Zeta crashed opening a split.
+navigationEvent = "1.0.2"
 kotlin = "2.4.10"
 composeBom = "2026.06.01"
 datastorePreferences = "1.2.1"
@@ -53,6 +56,7 @@ androidx-media3-ui = { group = "androidx.media3", name = "media3-ui", version.re
 
 # Activity
 androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" }
+androidx-navigationevent-compose = { group = "androidx.navigationevent", name = "navigationevent-compose", version.ref = "navigationEvent" }
 
 # Compose BOM
 androidx-compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
