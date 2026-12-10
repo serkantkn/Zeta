@@ -50,6 +50,10 @@ telefonlarında çalışıyor — ve hiçbir şeyi hiçbir yere göndermiyor.
   simgenin hemen yanında, istenirse sağ üst ya da sağ alt köşede. Sürükle, sırala, üst üste bırakıp klasör yap.
 - **Buzlu karolar** *(Pro)*. Saydam karoların arkasındaki duvar kağıdı buzlu cam gibi bulanıklaşabilir; ne kadar,
   ayarlardan.
+- **Karolarda duvar kağıdı.** Mozaik'te ve Panorama'da arka plan siyah ya da beyaz kalır, duvar kağıdı yalnızca
+  karoların içinden görünür ve kaydırırken karolardan yavaş kayar.
+- **Hazır duvar kağıtları.** Uygulamayla gelen beş resimden biri, duvar kağıdı sayfasından bir dokunuşla; telefonun
+  kendi duvar kağıdı da olur.
 - **Widget'lar.** Pil, fener, zamanlayıcı, ses modu ve arama; *(Pro)* dünya saati, geri sayım, notlardan bir
   yapılacaklar listesi ve günlük adım. Mozaik'te ve Panorama'da karo, Aura'da tablette listenin yanında durur; dört boyutun
   her biri için ayrı düzenlenmiş; sayaçlar Aura'nın saati gibi hane hane döner, pil widget'ı geniş
@@ -72,7 +76,7 @@ telefonlarında çalışıyor — ve hiçbir şeyi hiçbir yere göndermiyor.
   hub'lar, diyaloglar, eylem merkezi, ses çubuğu, bildirim şeridi ve klavye de Paper'a göre giyinir.
 - **Açık olanlar.** Home tuşuyla çıktığın hub arka planda kalır. Home'a çift basınca açık olanlar gelir: her
   hub ve uygulama ekran biçiminde bir kart, yan yana; dokun aç, çarpıyla ya da yukarı fırlatarak kapat
-  (istersen eskisi gibi alttaki şerit). Sistem erişimiyle - Shizuku ile ya da Android 12 ve sonrasında Zeta'nın
+  (istersen vurgu renginin üstünde, altlarında simge ve adlarıyla küçük düz kartlar ya da eskisi gibi alttaki şerit). Sistem erişimiyle - Shizuku ile ya da Android 12 ve sonrasında Zeta'nın
   kablosuz hata ayıklamayla kendi kurduğu erişimle - telefonun öteki açık uygulamaları da ekran
   görüntüleriyle burada; deneysel olarak telefonun son uygulamalar ekranının yerine de geçer. İki parmakla
   yukarı çekince ekran bölünür.
@@ -95,7 +99,7 @@ telefonlarında çalışıyor — ve hiçbir şeyi hiçbir yere göndermiyor.
   <img src="docs/img/baslangic-acik.png" width="150" alt="Açık tema">
   <img src="docs/img/gorunum.png" width="150" alt="Görünüm ayarları">
 </p>
-<p align="center"><sub>Varsayılan renk tasarıma göre (Mozaik mavi, Aura turuncu, Panorama kırmızı, Konsol yeşil), Aura'nın arkasında magentadan turuncuya bir ışıltı; on dört vurgu rengi, özel renk, koyu ve açık tema, saydamlık, köşe biçimi, karo aralığı.</sub></p>
+<p align="center"><sub>Varsayılan renk tasarıma göre (Mozaik mavi, Aura turuncu, Panorama kırmızı, Konsol yeşil), Aura'nın arkasında magentadan turuncuya bir ışıltı; on dört vurgu rengi, özel renk, koyu ve açık tema, saydamlık, köşe biçimi, karo aralığı, dörtten ona karo sütunu.</sub></p>
 
 ## Aura düzeni
 
@@ -131,6 +135,7 @@ Hepsi uygulamanın içinde, hepsi aynı dilde yazılmış:
 | **kitaplar** | okunanlar, kitaplık ve yazarlar; EPUB'lar kendi okuyucusunda sayfa sayfa (içindekiler, yazı boyutu, sesli okuma, geniş ekranda yan yana iki sayfa), PDF'ler dosyaların görüntüleyicisinde; kalınan yer saklanır |
 | **dosyalar** | klasörler karo olarak; kopyala · taşı · yapıştır · yeniden adlandır · sil · ayrıntılar, sürükleyerek üst klasöre taşı; metin, resim, ses, video ve PDF'i kendi açar; buluttaki dosyalar telefonun kendi seçicisiyle (Google Drive, OneDrive, Dropbox…) |
 | **sosyal** | seçtiğin uygulamaların mesajları tek akışta *(Pro)* |
+| **haritalar** | arama, ev, iş ve kayıtlı yerler, kişilerin adresleri, yakındakiler (eczane, akaryakıt, kafe…), son bakılanlar; bir yerin kartında rota önizlemesi (araba, bisiklet, yürüyerek; süre ve mesafe), sonra yol telefondaki navigasyon uygulamasında; fotoğrafların çekildikleri yerde *(Pro)*. Harita OpenStreetMap verisiyle, anahtarsız ve hesapsız |
 | **saat · takvim · hava durumu · hesap makinesi · kamera** | her biri kendi canlı karosuyla |
 
 Ve **uygulamalar** listesi: sık kullanılanlar başta, harfler kaydırırken üstte sabit kalır, basılı tutunca
@@ -181,9 +186,17 @@ kaydır sil, mesajlara yerinde yanıt ver. Başlatıcının kendi bildirimleri e
 hub'ına göre ayrılır. Hızlı eylemler panelin içinde düzenlenir: bir kareye basılı tut ya da "düzenle"ye dokun,
 sürükleyerek sırala, ✕ ile kaldır, yenilerini ekle (erişim noktası, koyu mod, göz koruma, alarmlar, kamera,
 hesap makinesi, notlar ve diğerleri). Panelin saydamlığı ve *(Pro)* arkasının bulanıklığı da orada, değiştikçe
-görünerek ayarlanır. Başlıktaki zil Android'in kendi bildirim panelini açar. Sessiz bildirimler açık gelir;
+görünerek ayarlanır. Bildirimlerin yanında sosyal hub bir sekmedir: başlığındaki "sosyal"a dokun ya da yana kaydır; mesaja dokununca kendi uygulamasında açılır. Başlıktaki zil Android'in kendi bildirim panelini açar. Sessiz bildirimler açık gelir;
 temizlenen bildirim söner, alttakiler yerine kayar. Tablette sağ kenardan bir sütun olarak gelir. Bir erişilebilirlik servisiyle çalışır;
 kilit ekranında Android'in kendi paneli kalır, böylece bildirimler kilitliyken görünmez.
+
+*(Pro)* **Kilit ekranı.** İstersen ekran kapanınca telefonun kilit ekranının üstüne Zeta'nınki iner: bir resim,
+büyük saat, gün ve tarih, sıradaki alarm ve bekleyen bildirimi olan uygulamaların simgeleriyle sayıları — ne yazdıkları
+görünmez. Yukarı fırlatınca kalkar; telefonda PIN, desen ya da şifre varsa doğrudan onun kutusu açılır. Şifre
+Android'in ayarlarında belirlenir. Resim telefonun kilit ekranı resmi, başlangıcın duvar kağıdı, hazır resimlerden
+biri ya da kendi resmin olabilir. Müzik çalarken üstte şarkı, sanatçı ve kapakla geri, duraklat ve ileri
+düğmeleri durur; istersen kilit ekranının arkasına resim yerine albüm kapağı geçer. Eylem merkezi ayarlarında, durum
+çubuğunun altında.
 
 <p align="center">
   <img src="docs/img/eylem-merkezi.gif" width="240" alt="Durum çubuğundan çekince eylem merkezi iner">
@@ -199,7 +212,7 @@ Geniş ekranda başlangıç Panorama'dır: tam ekran, gruplu karolar, yana doğr
 Uygulama listesi onun altında durur — yukarı kaydır ya da sol alttaki oka dokun, karolar ekranın üstünden
 çıkarken liste alttan gelir; aşağı kaydır, geri döner. Liste harflere göre gruplu, sütunlar önce aşağı sonra
 yana okunur, yana kayar; başlığın yanındaki menü ada, yüklenme tarihine ya da kullanıma göre sıralar. Basılı
-tutunca uygulama çubuğu alttan gelir. Panoyu ilk grubun ötesine çekince sosyal hub açılır.
+tutunca uygulama çubuğu alttan gelir. Sosyal hub eylem merkezinde bir sekmedir; eylem merkezi kapalıysa panoyu ilk grubun ötesine çekince açılır.
 Hub'lar da Panorama düzenindedir: başlıklar solda, açılan şey yanındaki bölmede, komutlar alttaki komut
 çubuğunda.
 
@@ -324,7 +337,7 @@ Mozaik'in ayarlar dili: pivot başlıklar, ince kaydırıcılar, köşeli anahta
 - Zeta klavyesi ve tahmin çubuğu *(Pro)*
 - Ses çubuğundan bildirim şeridine kadar aynı arayüz *(Pro)*
 - Türkçe, İngilizce, Fransızca, Almanca, İspanyolca, İtalyanca ve Brezilya Portekizcesi (klavye de: tanıdık on tuşlu düzen; Türkçede ç, ğ, ı, ö, ş, ü basılı tutunca gelir, düz yazılınca da otomatik düzeltme koyar; Fransızca AZERTY, Almanca QWERTZ, İspanyolca ñ, Portekizce ç ile; istenen dil PC düzeniyle de yazılır: o dilin bilgisayar klavyesindeki gibi rakam satırı, harf tuşları ve noktalama tuşlarıyla, shift tuşun üstündekini yazar)
-- Bölünmüş ekran: tablette dört, telefonda iki parmakla
+- Bölünmüş ekran: tablette dört parmakla sağa, telefonda iki parmakla yukarı çekince
 
 ## Ücretsiz ve Pro
 
@@ -338,10 +351,10 @@ ayarlar → hakkında → Zeta Pro, ya da kilitli herhangi bir şeye dokunarak).
 hesabıyla her telefonda geçerlidir; ayarların yerinde kalır. Pro şunları ekler:
 
 - **Görünüm:** Paper tasarımı, vurgu renklerinin tamamı, özel duvar kağıdı, buzlu karolar ve buzlu eylem merkezi, karo başına renk, ad, simge,
-  resim, animasyon, saydamlık ve yazı rengi, hub arka planı ayarları
+  resim, animasyon, saydamlık ve yazı rengi, hub arka planı ayarları, kilit ekranı
 - **Medya:** video oynatıcıda altyazı, ses parçası, hız, ekranı doldurma, sonraki bölüm ve küçük pencere;
   internetten şarkı sözü ve albüm kapağı
-- **Hub'lar:** sosyal hub, kilitli notlar, haberlerde kendi RSS kaynakların, tarayıcıda okuma listesine
+- **Hub'lar:** sosyal hub, haritada fotoğraflar, kilitli notlar, haberlerde kendi RSS kaynakların, tarayıcıda okuma listesine
   ekleme, PDF olarak kaydetme, çeviri ve sık kullanılanlar; başlangıca 10'dan fazla uygulama, birden çok
   hava durumu şehri
 - **Widget'lar:** dünya saati, geri sayım, yapılacaklar ve adım sayar
@@ -359,9 +372,9 @@ okunur, Pro ayarları silinmez, Pro'ya geçince olduğu gibi geri gelir.
 ## Gizlilik
 
 Sunucu yok. Uygulamada reklam, analiz, kullanıcı hesabı yok. Kişilerin, mesajların ve fotoğrafların telefonda kalır.
-Telefondan yalnızca hava durumu, haberler, şarkı sözü ve arama önerisi istekleri çıkar (tarayıcıda reklam
+Telefondan yalnızca hava durumu, haberler, harita (harita parçaları, aranan yer, yakındakiler, rota önizlemesi), şarkı sözü ve arama önerisi istekleri çıkar (tarayıcıda reklam
 engelleme açıksa haftada bir engelleme listesi de indirilir) — o da o özelliği kullandığında ve kimliğin eklenmeden. E-posta şifreleri ve kilitli notlar cihazda şifrelenir.
-Dört izin isteğe bağlıdır ve tek bir iş içindir: hassas konum yalnızca bağlı Wi-Fi ağının adını göstermek için
+Dört izin isteğe bağlıdır ve tek bir iş içindir: hassas konum yalnızca bağlı Wi-Fi ağının adını göstermek ve haritalar hub'ı açıkken nerede olduğunu göstermek için
 (hava durumu yuvarlanmış, yaklaşık konumu kullanır), yakındaki cihazlar yalnızca bağlı Bluetooth cihazlarının
 adları ve pil widget'ındaki pil düzeyleri için, fiziksel etkinlik yalnızca adım widget'ının bugünkü adımları sayması için (sayı telefonda kalır),
 TV listeleri yalnızca televizyonda, öteki uygulamalarda yarım bıraktıklarını ve onların öneri satırlarını ana ekranda
@@ -401,6 +414,11 @@ uygulamanın ayarlar › hakkında sayfasında.
 Karo glifleri Microsoft'un [Fluent UI System Icons](https://github.com/microsoft/fluentui-system-icons) setinden
 (MIT).
 
+Haritalar hub'ının haritasını [MapLibre Native](https://github.com/maplibre/maplibre-native) çizer (BSD 2-Clause);
+harita parçaları [OpenFreeMap](https://openfreemap.org)'ten, harita verisi © [OpenStreetMap](https://www.openstreetmap.org/copyright)
+katkıcılarından (ODbL). Arama ve yakındakiler [Photon](https://photon.komoot.io)'dan, rota önizlemesi
+[FOSSGIS](https://routing.openstreetmap.de)'in [OSRM](https://project-osrm.org) sunucusundan gelir.
+
 Kablosuz hata ayıklamayla eşleme Android'in [adb](https://android.googlesource.com/platform/packages/modules/adb/)
 eşleme protokolünü izler; SPAKE2'nin iki eğri noktası ve adımları [BoringSSL](https://boringssl.googlesource.com/boringssl/)'den
 alınmıştır (ikisi de Apache Lisansı 2.0).
@@ -416,7 +434,7 @@ Start, messages, music and the TV all speak one language, and the phone link let
 
 - **Start screen.** Small, medium, wide and large tiles; live tiles that turn by themselves; folders; pin apps,
   people, conversations, albums, records, notes and web pages. Every live tile is laid out for every size, its
-  count right beside its icon, and the wallpaper behind see-through tiles can be frosted. Every tile can be given its own colour, name,
+  count right beside its icon, and the wallpaper behind see-through tiles can be frosted - or, on Mosaic and Panorama, shown only through the tiles over black or white, drifting slowly as Start scrolls. Five ready-made pictures come with the app, a touch away on the wallpaper page. Every tile can be given its own colour, name,
   icon, picture, animation, transparency and ink, and reset with one tap. Any hub's tile can open another
   app instead. Four layouts: Mosaic (live tiles), Aura (a list of hubs as huge words), Panorama on tablets, and **Paper** *(Pro)* - Mosaic as a colour e-reader: a plain page (paper, white, sepia, grey, or night's white ink on black), ink type in Literata, soft colours, no motion and nothing that follows the finger - as on an e-reader a swipe or the arrows at the foot turn a whole page at once, with a "2 / 7" page count at the foot - whatever is touched turning to ink for a moment, and the screen clearing with a short black-and-white flash as a page turns (every page, every six, or never), with faint traces of the page before if wanted; on a tablet Start is a spread, the tiles on the left and today, recent apps and what is playing on the right.
 - **The Aura layout.** A list of hubs as words, each with a live line beneath it. In phone,
@@ -427,7 +445,7 @@ Start, messages, music and the TV all speak one language, and the phone link let
   stand as Mosaic tiles beside the list.
 - **Tablet.** Panorama's Start, full screen and grouped; a swipe up slides it off while the app list rises from
   below — apps under their letters in columns, scrolling sideways, ordered by name, install date or use, with
-  the app bar on a hold. Pulling the board past its first group opens the social hub.
+  the app bar on a hold. The social hub is a tab of the action center; with the action center off, pulling the board past its first group opens it.
 - **Television.** On Android TV and Google TV the launcher is worked with the remote, with the hubs that make
   sense on a TV: music + videos with the player, pictures, weather, news, clock, files and settings. Four designs,
   chosen in settings → look → TV design, Start and every hub with them: **Console**, a games
@@ -456,20 +474,26 @@ Start, messages, music and the TV all speak one language, and the phone link let
   hidden from Start.
 - **Action center.** A pull from the status bar brings down the action center instead of
   Android's shade: quick actions, a thin brightness slider, the music playing, and notifications grouped by
-  app — the launcher's own by hub — to open, swipe away or answer in place; a bell opens Android's own shade,
+  app — the launcher's own by hub — to open, swipe away or answer in place; the social hub is a tab beside them; a bell opens Android's own shade,
   and a cleared notification fades while those below slide up. On a tablet it is a column from
   the right edge. It runs on an accessibility service, and the lock screen keeps Android's own shade.
+- **Lock screen** *(Pro)*. Zeta's own can come down over the phone's as the screen goes off: a picture, the time
+  large, the day and date, the next alarm, and the icons of the apps with something waiting and how many - never what
+  they say. Flicked up it goes; with a PIN, pattern or password set, the phone's own box for it opens at once. The
+  password itself is set in Android's settings. While music plays, the song, its singer and its cover stand along
+  the top with back, pause and next; if you like, the album cover takes the picture's place behind it.
 - **Hubs, all in-app.** Phone, Messaging (picture messages, search in a conversation, delivery reports),
   People (a panorama: all, what's new, recent), Pictures, Music + Videos (with the launcher's
   own video player: small window, resume where you left off, subtitles, sound tracks, speed, the next
   episode, a touch lock), Internet, News, Email, Notes, Files (folders as tiles; copy, cut, paste, rename,
   delete, details, drag up a folder; opens text, pictures, sound, video and PDF itself; cloud files through the phone's own picker), Social,
   Books (EPUBs a page at a time in its own reader, reading aloud, two pages side by side on a wide screen),
-  Clock, Calendar, Weather, Calculator, Camera. Notes, news and web pages can be read aloud. Hubs left with
-  Home keep running; a double press of Home shows everything open as full-screen cards side by side - with
+  Maps (search, home, work and saved places, what is nearby, a route preview by car, bike or on foot handed on to your
+  navigation app, and with Pro your photos where they were taken), Clock, Calendar, Weather, Calculator, Camera. Notes, news and web pages can be read aloud. Hubs left with
+  Home keep running; a double press of Home shows everything open as full-screen cards side by side (or as small flat classic cards on the accent colour, each with its icon and name under it, or the strip at the foot) - with
   system access (Shizuku, or on Android 12 and later Zeta's own through wireless debugging) the phone's other open
   apps too, and, as an experiment, in place of the phone's own recents - and a
-  two-finger swipe splits the screen. On a tablet a hub
+  two fingers drawn up split the screen (four drawn to the right on a tablet). On a tablet a hub
   has its headings down the left, what is open in a pane beside them, and a command bar.
 - **Internet and news.** Reading view offered beside the address where a page suits it, a reading list kept
   for offline, ad and tracker blocking with a per-site switch, a padlock and a proper warning for a bad
@@ -493,9 +517,9 @@ Start, messages, music and the TV all speak one language, and the phone link let
 - **Free and Pro.** Start, every hub, the action center, the tablet layout, the TV interface (the Console and Aura designs,
   other apps' continue watching and the phone link) and the default-app roles are whole in the free edition. Pro is one purchase inside the app, through Google Play (settings → about → Zeta
   Pro, or touch anything locked); bought once, it holds on every phone signed in to the same Google account.
-  Pro adds all accent colours, custom wallpaper, frosted tiles, each tile's own look,
+  Pro adds all accent colours, custom wallpaper, the lock screen, frosted tiles, each tile's own look,
   the hubs' background settings, the video player's subtitles, sound tracks, speed, fill, next episode and
-  small window, online lyrics and covers, the social hub, locked notes, the news hub's own RSS sources, the
+  small window, online lyrics and covers, the social hub, photos on the map, locked notes, the news hub's own RSS sources, the
   browser's reading list, PDF, translation and favourites, the Paper design, the TV's Lounge and Showcase designs, Zeta's keyboard, volume bar and banners.
   Pro can be tried free for 10 days: the app asks once, and settings → about → Zeta Pro starts it later.
   When it ends, Pro's features close, and what was set in Pro waits, untouched, for Pro to be bought. The
@@ -506,9 +530,9 @@ Start, messages, music and the TV all speak one language, and the phone link let
   buttons, the bar, a live tile) and Zeta draws it on phones and tablets, in Aura and in Mosaic, like one of its own.
   No code goes into Zeta, no hub is added without the person's say, and Zeta gives a hub none of their data.
   ZetaHubKit is Apache 2.0, in the public repository's [`hubkit/`](https://github.com/serkantkn/Zeta/tree/main/hubkit); guide: [write a hub for Zeta](https://serkantkn.github.io/Zeta/developers.html).
-- **Privacy.** No server, and in the app no ads, no analytics, no account. Only weather, news, lyrics and search suggestions
+- **Privacy.** No server, and in the app no ads, no analytics, no account. Only weather, news, maps (tiles, a place searched for, what is nearby, a route preview), lyrics and search suggestions
   (and, with blocking on, a weekly blocklist download) ever leave the phone, and only when you use them. Four
-  optional permissions do one thing each: precise location only shows the Wi-Fi network's name (the weather
+  optional permissions do one thing each: precise location only shows the Wi-Fi network's name and, while the maps hub is open, where you are (the weather
   keeps to a rounded, approximate position), nearby devices only names the Bluetooth devices connected and their
   battery levels, physical activity only counts today's steps for the steps widget (the count stays on the phone),
   and on a TV the TV listings only bring other apps' continue watching and rows of picks to Start (read on the TV;
@@ -518,4 +542,4 @@ Start, messages, music and the TV all speak one language, and the phone link let
 **Download** the APK from [Releases](https://github.com/serkantkn/Zeta/releases) (Android 9 or later; the
 same file runs on phones, tablets and Android TV / Google TV) and report bugs or ideas in
 [issues](https://github.com/serkantkn/Zeta/issues). Written in Kotlin, all of the UI in Jetpack Compose.
-**Zeta is closed source** and free to use; only [`hubkit/`](hubkit/) (ZetaHubKit) is open, under the Apache License 2.0. Tile glyphs are Microsoft's Fluent UI System Icons (MIT); pairing with wireless debugging follows Android's adb pairing protocol, with SPAKE2's two curve points and steps from BoringSSL (both Apache 2.0); the TV designs use the Selawik and Nunito typefaces and Paper uses Literata (SIL OFL 1.1). The keyboard's word lists are adapted from FrequencyWords (CC BY-SA 4.0) and Tatoeba (CC BY 2.0 FR). The offensive-word filter draws on LDNOOBW (CC BY 4.0).
+**Zeta is closed source** and free to use; only [`hubkit/`](hubkit/) (ZetaHubKit) is open, under the Apache License 2.0. Tile glyphs are Microsoft's Fluent UI System Icons (MIT); the maps hub's map is drawn by MapLibre Native (BSD 2-Clause) from OpenFreeMap's tiles, map data © OpenStreetMap contributors (ODbL), with search from Photon and route previews from FOSSGIS's OSRM server; pairing with wireless debugging follows Android's adb pairing protocol, with SPAKE2's two curve points and steps from BoringSSL (both Apache 2.0); the TV designs use the Selawik and Nunito typefaces and Paper uses Literata (SIL OFL 1.1). The keyboard's word lists are adapted from FrequencyWords (CC BY-SA 4.0) and Tatoeba (CC BY 2.0 FR). The offensive-word filter draws on LDNOOBW (CC BY 4.0).

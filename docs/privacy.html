@@ -30,14 +30,14 @@
 <body>
 <main>
 <h1>Zeta — Privacy Policy</h1>
-<p>Last updated: 22 November 2026 · Version 1.15</p>
+<p>Last updated: 10 December 2026 · Version 1.18</p>
 <h2>In short</h2>
 <p>Zeta has no server. None of your data reaches us, because there is nowhere for it to
 go. There is no advertising network in the app, no analytics, no crash reporting and no
 account. Everything it reads — your contacts, your messages, your pictures, your notes —
 stays on your phone.</p>
 <p>The only things that leave are the smallest pieces needed to do something you asked for:
-approximate location for the weather, a track name for lyrics, what you type for search
+approximate location for the weather, the part of the map you look at, the place you search for and the two ends of a route you ask for, a track name for lyrics, what you type for search
 suggestions, the topics and sites you chose for the news; if you want, the question whether a newer version is out. Each one is listed below.</p>
 <h2>What stays on the phone</h2>
 <p>None of this leaves your device. Every permission is asked for only when the part of the app
@@ -88,7 +88,11 @@ that needs it is used; refuse one and that part stops working, the rest carries 
 </tr>
 <tr>
 <td>Precise location <em>(optional)</em></td>
-<td>Only to show the name of the Wi-Fi network you are on, in settings → connections: Android gives a network's name only to apps holding this. Your position is not read with it; the weather uses a rounded, approximate one. A website you allow location in the browser may get it precisely, as in any browser.</td>
+<td>To show the name of the Wi-Fi network you are on, in settings → connections (Android gives a network's name only to apps holding this), and in the maps hub to show where you are, put places near you first in a search, find what is nearby and start a route where you are. It is read only while the maps hub is open; never in the background, and it is not kept. The weather uses a rounded, approximate position. A website you allow location in the browser may get it precisely, as in any browser.</td>
+</tr>
+<tr>
+<td>Location in photos <em>(optional, Pro)</em></td>
+<td>Only for the maps hub's photos page: with Android's "access media location" permission, the place saved inside each photo, where it was taken, is read and the photo is put there on the map. The places read are kept on the phone, in the app's own folder, and sent nowhere.</td>
 </tr>
 <tr>
 <td>Nearby devices <em>(optional)</em></td>
@@ -108,7 +112,11 @@ that needs it is used; refuse one and that part stops working, the rest carries 
 </tr>
 <tr>
 <td>Accessibility service <em>(optional)</em></td>
-<td>If you turn it on in settings: to see the volume keys for Zeta's volume bar; with the action center on, to find the status bar from the kind of windows on screen and to tell that Android's notification shade has opened from the system interface's window name; while the action center is out, to tell the home screen or the recent apps screen coming forward from only the app and class name of its window, and put the action center away; with "in place of recents" chosen, to see only the app and class name of the window that comes forward and to catch the recent apps key; while the action center is out, Back, to put it away; on a connected keyboard, Alt+Tab (Tab, Shift+Tab and Esc while Alt is held) for Zeta's screen of what is open. No other key is looked at, and what you type is not seen. The text of other apps' screens is not read; nothing is kept or sent.</td>
+<td>If you turn it on in settings: to see the volume keys for Zeta's volume bar; with the action center on, to find the status bar from the kind of windows on screen and to tell that Android's notification shade has opened from the system interface's window name; with Zeta's status bar on, to see from the kind and position of the windows on screen whether the system's status bar is showing, so that Zeta's own is drawn over it; while the action center is out, to tell the home screen or the recent apps screen coming forward from only the app and class name of its window, and put the action center away; with "in place of recents" chosen, to see only the app and class name of the window that comes forward and to catch the recent apps key; while the action center is out, Back, to put it away; if you ask for it, to turn the screen off when you tap the lock square or tap twice on an empty part of Start; on a connected keyboard, Alt+Tab (Tab, Shift+Tab and Esc while Alt is held) for Zeta's screen of what is open. No other key is looked at, and what you type is not seen. The text of other apps' screens is not read; nothing is kept or sent.</td>
+</tr>
+<tr>
+<td>Zeta's lock screen <em>(optional, Pro)</em></td>
+<td>If you turn it on, it comes down over the phone's own as the screen goes off. It shows the icons of the apps with notifications waiting and how many (never what they say), the song playing with its artist and cover (from Android's media sessions) and the next alarm. It looks at whether the phone's own lock has been lifted, so that it goes up by itself after a fingerprint or a face; the password is Android's, and Zeta never sees it. None of it is kept or leaves the phone.</td>
 </tr>
 <tr>
 <td>Reading aloud</td>
@@ -125,6 +133,8 @@ identity, your device id or an advertising id.</p>
 <p><strong>Weather — open-meteo.com</strong>
 Your approximate location (latitude/longitude, rounded to about a kilometre), or the name of a city you searched for. No
 account, nothing identifying.</p>
+<p><strong>Maps — OpenFreeMap (tiles.openfreemap.org), Photon (photon.komoot.io), FOSSGIS (routing.openstreetmap.de)</strong>
+When you use the maps hub, the map's tiles are downloaded from OpenFreeMap; those requests show which part of the map you are looking at. When you search for a place, what you type goes to Photon with your position, so that places near you come first; when you look at what is nearby, your position and the kind you chose (pharmacy, fuel…); when you hold a point on the map, that point, to find its name. When you ask for a route preview, where you are and where you are going go to FOSSGIS's routing server. No account, no identity. The places you save, the ones you looked at lately and where the map was last are kept only on the phone. When you tap "start", the place you are going to is handed to the navigation app you chose; what that app does with it is up to its own terms.</p>
 <p><strong>Lyrics and album art — lrclib.net, musicbrainz.org, coverartarchive.org, itunes.apple.com</strong>
 Only if you switched it on in settings. What is sent is the title, artist and album of the
 track playing. Your file is never uploaded.</p>
