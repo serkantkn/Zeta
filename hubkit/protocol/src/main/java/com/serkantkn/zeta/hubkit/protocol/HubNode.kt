@@ -22,6 +22,14 @@ class HubNode(
     fun string(name: String): String? = props.getString(name)
     fun int(name: String, default: Int = 0): Int = props.getInt(name, default)
     fun boolean(name: String, default: Boolean = false): Boolean = props.getBoolean(name, default)
+    /** A number given as a Double or an Int. */
+    fun double(name: String, default: Double = 0.0): Double = when (val v = props.get(name)) {
+        is Double -> v
+        is Int -> v.toDouble()
+        is Long -> v.toDouble()
+        is Float -> v.toDouble()
+        else -> default
+    }
 
     /** The children of one kind, in order. */
     fun childrenOf(type: String): List<HubNode> = children.filter { it.type == type }

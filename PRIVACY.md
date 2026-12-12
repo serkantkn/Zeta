@@ -1,6 +1,6 @@
 # Zeta — Gizlilik Politikası
 
-Son güncelleme: 10 Aralık 2026 · Sürüm 1.18
+Son güncelleme: 12 Aralık 2026 · Sürüm 1.19
 
 ## Kısaca
 
@@ -11,7 +11,7 @@ telefonunuzda kalır.
 
 Telefondan çıkan tek şey, sizin istediğiniz bir işi yapmak için gereken en küçük bilgidir:
 hava durumu için yaklaşık konum, harita için baktığınız bölge, aradığınız yer ve rota istediğiniz iki nokta, şarkı sözü için parça adı, arama önerisi için yazdığınız
-metin, haberler için seçtiğiniz konular ve siteler; isterseniz yeni bir sürüm olup olmadığı sorusu. Aşağıda tek tek yazılı.
+metin, haberler için seçtiğiniz konular ve siteler, hub mağazasından aldığınız hub'lar ve eklediğiniz bir hub'ın adını verdiği sitelere sorduğu; isterseniz yeni bir sürüm olup olmadığı sorusu. Aşağıda tek tek yazılı.
 
 ## Telefonda kalan veriler
 
@@ -76,6 +76,9 @@ bildirimine tabidir ve bize ulaşmaz. Daha yeni bir sürüm varsa bir bildirimle
 GitHub'daki sürüm sayfası açılır, uygulama kendiliğinden bir şey indirmez ya da kurmaz. Cevabınız
 yedeklenmez, yeni bir telefonda yeniden sorulur; ayarlar → hakkında'dan açılıp kapatılır, kapatınca
 bulunan sürüm de unutulur. Google Play'den kurulan Zeta bunu hiç yapmaz; onun güncellemelerini Play yapar.
+
+**Hub mağazası ve Zeta'ya eklenen hub'lar — serkantkn.github.io (GitHub) ve her hub'ın adını verdiği siteler**
+Hub mağazası (ayarlar → hub'lar) yalnızca açıkken hub listesini siteden ister; yüklediğiniz bir hub da aynı siteden indirilir. Saklanmadan önce Zeta onun listede adı geçen dosyanın ta kendisi olduğunu ve mağazanın imzasını taşıdığını denetler. Bu isteklerde kimliğiniz ya da cihaz numaranız yoktur, tarayıcı kimliği olarak yalnızca "Zeta" yazılır; GitHub, yeni sürüm denetiminde olduğu gibi IP adresini ve zamanı görür. Mağazadan ya da bir dosyadan eklenen hub, Zeta'nın çizdiği bir sayfadır. Yalnızca kendi izinli adresler listesindeki sitelere, https ile ve çerezsiz bağlanabilir; mağaza bu listeyi hub'ın sayfasında, siz yüklemeden önce gösterir. Gösterdiği resimler, sesler ve filmler de yalnızca bu sitelerden gelir. Onlara gönderdiği şey o hub'ın işidir; örneğin aramasına yazdığınız. Zeta hub'lara kişilerinizi, mesajlarınızı, dosyalarınızı ya da konumunuzu vermez. Bir hub'ın sakladığı şey telefonda, uygulamanın kendi klasöründe kalır ve hub kaldırılınca gider. O sitelerin isteklerle ne yaptığı kendi koşullarına tabidir.
 
 **E-posta — sizin belirlediğiniz sunucular**
 Girdiğiniz IMAP/SMTP sunucusuna doğrudan bağlanılır. Aradan geçen kimse yok; bizim

@@ -1,0 +1,2 @@
+# The store's hubs are signed byte for byte: git must not change their line endings.
+docs/hubs/*.json -text

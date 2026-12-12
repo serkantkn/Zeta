@@ -1,0 +1,206 @@
+{
+  "zetaHub": 1,
+  "id": "zeta.example.showcase",
+  "version": 2,
+  "allow": ["upload.wikimedia.org"],
+  "title": "@title",
+  "startPage": "lists",
+  "store": {
+    "author": "Zeta",
+    "summary": { "en": "every part a hub can have", "tr": "bir hub'ın olabilecek her parçası", "fr": "chaque élément qu'un hub peut avoir", "de": "jeder baustein, den ein hub haben kann", "es": "cada pieza que puede tener un hub", "it": "ogni elemento che un hub può avere", "pt": "cada peça que um hub pode ter" },
+    "description": {
+      "en": "Lists, cards, inputs, sound, film, a calendar, a map and a chart, in four pages - a place to see what a hub document can do.",
+      "tr": "Listeler, kartlar, girdiler, ses, film, takvim, harita ve grafik, dört sayfada - bir hub belgesinin neler yapabildiğini görmek için.",
+      "fr": "Listes, cartes, saisies, son, film, calendrier, carte et graphique, en quatre pages - pour voir ce que peut faire un document de hub.",
+      "de": "Listen, Karten, Eingaben, Ton, Film, Kalender, Karte und Diagramm auf vier Seiten - um zu sehen, was ein Hub-Dokument kann.",
+      "es": "Listas, tarjetas, entradas, sonido, película, calendario, mapa y gráfico, en cuatro páginas: para ver lo que puede hacer un documento de hub.",
+      "it": "Elenchi, schede, input, suono, film, calendario, mappa e grafico, in quattro pagine: per vedere cosa sa fare un documento di hub.",
+      "pt": "Listas, cartões, entradas, som, filme, calendário, mapa e gráfico, em quatro páginas - para ver o que um documento de hub pode fazer."
+    }
+  },
+  "strings": {
+    "en": {
+      "title": "parts", "lists": "lists", "layout": "layout", "inputs": "inputs", "media": "media",
+      "find": "find a person", "people": "people", "chosen": "chosen", "call": "call", "remove": "remove", "removed": "removed",
+      "sure": "remove this person?", "sure_text": "they leave the list.", "keep": "keep",
+      "albums": "albums", "today": "today", "steps": "steps", "goal": "goal", "size": "size",
+      "note": "a note", "message": "a message", "volume": "volume", "colour": "colour", "red": "red", "green": "green", "blue": "blue",
+      "day": "day", "time": "time", "quiet": "quiet hours", "quiet_sub": "no sound at night",
+      "hello": "hi! are you coming tonight?", "yes": "yes, at eight.", "sound": "a sound", "sound_sub": "an example recording",
+      "mountain": "the mountain in the morning", "film": "a short film", "read": "about this hub",
+      "read_body": "every part of this hub is written in a document.\n\nzeta draws it, runs what it says when it is touched, and keeps what changes.",
+      "where": "a tower in paris", "week": "this week", "refreshed": "refreshed", "sent": "sent"
+    },
+    "tr": {
+      "title": "parçalar", "lists": "listeler", "layout": "yerleşim", "inputs": "girdiler", "media": "medya",
+      "find": "bir kişi bul", "people": "kişiler", "chosen": "seçili", "call": "ara", "remove": "kaldır", "removed": "kaldırıldı",
+      "sure": "bu kişi kaldırılsın mı?", "sure_text": "listeden çıkar.", "keep": "kalsın",
+      "albums": "albümler", "today": "bugün", "steps": "adım", "goal": "hedef", "size": "boyut",
+      "note": "bir not", "message": "bir mesaj", "volume": "ses", "colour": "renk", "red": "kırmızı", "green": "yeşil", "blue": "mavi",
+      "day": "gün", "time": "saat", "quiet": "sessiz saatler", "quiet_sub": "gece ses yok",
+      "hello": "selam! bu akşam geliyor musun?", "yes": "evet, sekizde.", "sound": "bir ses", "sound_sub": "örnek bir kayıt",
+      "mountain": "sabah dağ", "film": "kısa bir film", "read": "bu hub hakkında",
+      "read_body": "bu hub'ın her parçası bir belgede yazılı.\n\nzeta onu çizer, dokunulunca yazılanı yapar ve değişeni saklar.",
+      "where": "paris'te bir kule", "week": "bu hafta", "refreshed": "yenilendi", "sent": "gönderildi"
+    },
+    "fr": {
+      "title": "éléments", "lists": "listes", "layout": "mise en page", "inputs": "saisies", "media": "médias",
+      "find": "trouver une personne", "people": "personnes", "chosen": "choisis", "call": "appeler", "remove": "supprimer", "removed": "supprimé",
+      "sure": "supprimer cette personne ?", "sure_text": "elle quitte la liste.", "keep": "garder",
+      "albums": "albums", "today": "aujourd'hui", "steps": "pas", "goal": "objectif", "size": "taille",
+      "note": "une note", "message": "un message", "volume": "volume", "colour": "couleur", "red": "rouge", "green": "vert", "blue": "bleu",
+      "day": "jour", "time": "heure", "quiet": "heures calmes", "quiet_sub": "aucun son la nuit",
+      "hello": "salut ! tu viens ce soir ?", "yes": "oui, à huit heures.", "sound": "un son", "sound_sub": "un enregistrement d'exemple",
+      "mountain": "la montagne le matin", "film": "un court métrage", "read": "à propos de ce hub",
+      "read_body": "chaque élément de ce hub est écrit dans un document.\n\nzeta le dessine, fait ce qu'il dit quand on le touche, et garde ce qui change.",
+      "where": "une tour à paris", "week": "cette semaine", "refreshed": "actualisé", "sent": "envoyé"
+    },
+    "de": {
+      "title": "bausteine", "lists": "listen", "layout": "anordnung", "inputs": "eingaben", "media": "medien",
+      "find": "person suchen", "people": "personen", "chosen": "ausgewählt", "call": "anrufen", "remove": "entfernen", "removed": "entfernt",
+      "sure": "diese person entfernen?", "sure_text": "sie verlässt die liste.", "keep": "behalten",
+      "albums": "alben", "today": "heute", "steps": "schritte", "goal": "ziel", "size": "größe",
+      "note": "eine notiz", "message": "eine nachricht", "volume": "lautstärke", "colour": "farbe", "red": "rot", "green": "grün", "blue": "blau",
+      "day": "tag", "time": "uhrzeit", "quiet": "ruhezeiten", "quiet_sub": "nachts kein ton",
+      "hello": "hi! kommst du heute abend?", "yes": "ja, um acht.", "sound": "ein ton", "sound_sub": "eine beispielaufnahme",
+      "mountain": "der berg am morgen", "film": "ein kurzfilm", "read": "über diesen hub",
+      "read_body": "jeder baustein dieses hubs steht in einem dokument.\n\nzeta zeichnet ihn, tut beim berühren, was dort steht, und behält, was sich ändert.",
+      "where": "ein turm in paris", "week": "diese woche", "refreshed": "aktualisiert", "sent": "gesendet"
+    },
+    "es": {
+      "title": "piezas", "lists": "listas", "layout": "diseño", "inputs": "entradas", "media": "medios",
+      "find": "buscar a alguien", "people": "personas", "chosen": "elegidos", "call": "llamar", "remove": "quitar", "removed": "quitado",
+      "sure": "¿quitar a esta persona?", "sure_text": "sale de la lista.", "keep": "mantener",
+      "albums": "álbumes", "today": "hoy", "steps": "pasos", "goal": "meta", "size": "tamaño",
+      "note": "una nota", "message": "un mensaje", "volume": "volumen", "colour": "color", "red": "rojo", "green": "verde", "blue": "azul",
+      "day": "día", "time": "hora", "quiet": "horas de silencio", "quiet_sub": "sin sonido de noche",
+      "hello": "¡hola! ¿vienes esta noche?", "yes": "sí, a las ocho.", "sound": "un sonido", "sound_sub": "una grabación de ejemplo",
+      "mountain": "la montaña por la mañana", "film": "un cortometraje", "read": "sobre este hub",
+      "read_body": "cada pieza de este hub está escrita en un documento.\n\nzeta lo dibuja, hace lo que dice al tocarlo y guarda lo que cambia.",
+      "where": "una torre en parís", "week": "esta semana", "refreshed": "actualizado", "sent": "enviado"
+    },
+    "it": {
+      "title": "elementi", "lists": "elenchi", "layout": "layout", "inputs": "input", "media": "media",
+      "find": "trova una persona", "people": "persone", "chosen": "scelti", "call": "chiama", "remove": "rimuovi", "removed": "rimosso",
+      "sure": "rimuovere questa persona?", "sure_text": "esce dall'elenco.", "keep": "tieni",
+      "albums": "album", "today": "oggi", "steps": "passi", "goal": "obiettivo", "size": "taglia",
+      "note": "una nota", "message": "un messaggio", "volume": "volume", "colour": "colore", "red": "rosso", "green": "verde", "blue": "blu",
+      "day": "giorno", "time": "ora", "quiet": "ore di silenzio", "quiet_sub": "nessun suono di notte",
+      "hello": "ciao! vieni stasera?", "yes": "sì, alle otto.", "sound": "un suono", "sound_sub": "una registrazione d'esempio",
+      "mountain": "la montagna al mattino", "film": "un cortometraggio", "read": "su questo hub",
+      "read_body": "ogni elemento di questo hub è scritto in un documento.\n\nzeta lo disegna, fa ciò che dice quando lo tocchi e tiene ciò che cambia.",
+      "where": "una torre a parigi", "week": "questa settimana", "refreshed": "aggiornato", "sent": "inviato"
+    },
+    "pt": {
+      "title": "peças", "lists": "listas", "layout": "layout", "inputs": "entradas", "media": "mídia",
+      "find": "encontrar alguém", "people": "pessoas", "chosen": "escolhidos", "call": "ligar", "remove": "remover", "removed": "removido",
+      "sure": "remover esta pessoa?", "sure_text": "ela sai da lista.", "keep": "manter",
+      "albums": "álbuns", "today": "hoje", "steps": "passos", "goal": "meta", "size": "tamanho",
+      "note": "uma nota", "message": "uma mensagem", "volume": "volume", "colour": "cor", "red": "vermelho", "green": "verde", "blue": "azul",
+      "day": "dia", "time": "hora", "quiet": "horas de silêncio", "quiet_sub": "sem som à noite",
+      "hello": "oi! você vem hoje à noite?", "yes": "sim, às oito.", "sound": "um som", "sound_sub": "uma gravação de exemplo",
+      "mountain": "a montanha de manhã", "film": "um curta", "read": "sobre este hub",
+      "read_body": "cada peça deste hub está escrita num documento.\n\no zeta o desenha, faz o que ele diz quando é tocado e guarda o que muda.",
+      "where": "uma torre em paris", "week": "esta semana", "refreshed": "atualizado", "sent": "enviado"
+    }
+  },
+  "state": {
+    "query": "",
+    "people": [
+      { "name": "Ada", "picked": false }, { "name": "Ali", "picked": true }, { "name": "Bora", "picked": false },
+      { "name": "Cem", "picked": false }, { "name": "Deniz", "picked": false }, { "name": "Elif", "picked": false },
+      { "name": "Mira", "picked": false }, { "name": "Nil", "picked": false }, { "name": "Zeynep", "picked": false }
+    ],
+    "refreshes": 0,
+    "steps": 6400, "goal": 10000, "size": "m",
+    "note": "", "draft": "", "volume": 4, "colour": "blue", "day": "2026-12-24", "time": "08:30", "quiet": true,
+    "chat": [ { "text": "@hello", "mine": false, "at": "19:02" }, { "text": "@yes", "mine": true, "at": "19:05" } ],
+    "busy": ["2026-12-03", "2026-12-12", "2026-12-24"],
+    "week": [ { "label": "mon", "value": 4 }, { "label": "tue", "value": 7 }, { "label": "wed", "value": 3 }, { "label": "thu", "value": 9 }, { "label": "fri", "value": 6 } ]
+  },
+  "pages": [
+    {
+      "id": "lists",
+      "title": "@lists",
+      "onRefresh": [ { "set": "refreshes", "to": "{refreshes + 1}" }, { "toast": "@refreshed" } ],
+      "content": [
+        { "type": "search", "id": "find", "label": "@find", "value": "{query}" },
+        { "type": "section", "id": "head", "title": "{countWhere(people, 'picked', true)} @chosen" },
+        {
+          "type": "item", "id": "person", "each": "people", "as": "p", "key": "{p.name}",
+          "filter": "empty(query) || contains(p.name, query)", "sort": "p.name", "letters": "p.name",
+          "title": "{p.name}", "checked": "{p.picked}",
+          "menu": [
+            { "label": "@call", "do": [ { "toast": "@call {p.name}" } ] },
+            { "label": "@remove", "do": [ { "ask": { "title": "@sure", "text": "@sure_text", "yes": "@remove", "no": "@keep" },
+                                            "then": [ { "remove": "p" }, { "toast": "@removed" } ] } ] }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "layout",
+      "title": "@layout",
+      "content": [
+        { "type": "bigNumber", "id": "steps", "value": "{steps}", "label": "@steps @today" },
+        { "type": "progress", "id": "goal", "title": "@goal {goal}", "value": "{steps / goal}" },
+        { "type": "chips", "id": "size", "value": "{size}", "options": ["s", "m", "l", "xl"] },
+        { "type": "strip", "id": "albums", "title": "@albums", "content": [
+          { "type": "card", "id": "a1", "title": "@mountain", "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Fronalpstock_big.jpg/960px-Fronalpstock_big.jpg", "wide": true },
+          { "type": "card", "id": "a2", "title": "@where", "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg/500px-Tour_Eiffel_Wikimedia_Commons.jpg" },
+          { "type": "card", "id": "a3", "title": "@film", "count": 3 }
+        ] },
+        { "type": "grid", "id": "grid", "columns": 3, "content": [
+          { "type": "card", "id": "g", "each": "people", "as": "p", "key": "{p.name}", "title": "{p.name}", "onClick": [ { "toggle": "p.picked" } ], "count": "{if(p.picked, 1, 0)}" }
+        ] },
+        { "type": "group", "id": "row", "direction": "row", "content": [
+          { "type": "button", "id": "b1", "label": "@call", "onClick": [ { "toast": "@call" } ] },
+          { "type": "button", "id": "b2", "label": "@remove", "onClick": [ { "toast": "@removed" } ] }
+        ] },
+        { "type": "text", "id": "q", "style": "quote", "text": "@read_body" }
+      ]
+    },
+    {
+      "id": "inputs",
+      "title": "@inputs",
+      "content": [
+        { "type": "textField", "id": "note", "label": "@note", "value": "{note}", "lines": 4 },
+        { "type": "slider", "id": "volume", "title": "@volume", "value": "{volume}", "min": 0, "max": 10, "step": 1 },
+        { "type": "choice", "id": "colour", "title": "@colour", "value": "{colour}", "options": [
+          { "label": "@red", "value": "red" }, { "label": "@green", "value": "green" }, { "label": "@blue", "value": "blue" } ] },
+        { "type": "date", "id": "day", "title": "@day", "value": "{day}" },
+        { "type": "time", "id": "time", "title": "@time", "value": "{time}" },
+        { "type": "switch", "id": "quiet", "title": "@quiet", "subtitle": "@quiet_sub", "checked": "{quiet}" },
+        { "type": "value", "id": "summary", "title": "@colour", "value": "{colour} · {volume} · {day} {time}" }
+      ]
+    },
+    {
+      "id": "media",
+      "title": "@media",
+      "content": [
+        { "type": "bubble", "id": "msg", "each": "chat", "as": "m", "text": "{m.text}", "meta": "{m.at}", "mine": "{m.mine}" },
+        { "type": "composer", "id": "say", "label": "@message", "value": "{draft}", "onSubmit": [
+          { "if": "trim(draft) != ''", "then": [ { "add": "chat", "item": { "text": "{trim(draft)}", "mine": true, "at": "{now('HH:mm')}" } }, { "set": "draft", "to": "" } ] } ] },
+        { "type": "audio", "id": "sound", "title": "@sound", "subtitle": "@sound_sub", "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Example.ogg" },
+        { "type": "photo", "id": "photo", "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Fronalpstock_big.jpg/960px-Fronalpstock_big.jpg", "caption": "@mountain" },
+        { "type": "video", "id": "film", "title": "@film",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c0/Big_Buck_Bunny_4K.webm/Big_Buck_Bunny_4K.webm.480p.vp9.webm",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Big_Buck_Bunny_4K.webm/960px--Big_Buck_Bunny_4K.webm.jpg" },
+        { "type": "article", "id": "read", "title": "@read", "byline": "zeta", "body": "@read_body" },
+        { "type": "calendar", "id": "cal", "value": "{day}", "data": "{busy}" },
+        { "type": "map", "id": "map", "title": "@where", "lat": 48.8584, "lon": 2.2945 },
+        { "type": "chart", "id": "chart", "title": "@week", "kind": "bar", "data": "{week}" }
+      ]
+    }
+  ],
+  "bar": {
+    "actions": [ { "label": "@remove", "icon": "delete", "do": [
+      { "ask": { "title": "@sure", "text": "@sure_text", "yes": "@remove", "no": "@keep" },
+        "then": [ { "set": "people", "to": "{whereNot(people, 'picked', true)}" }, { "toast": "@removed" } ] } ] } ]
+  },
+  "tile": {
+    "count": "{countWhere(people, 'picked', true)}",
+    "lines": ["{steps} @steps", "{size(chat)} @message", "{day}"],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Fronalpstock_big.jpg/960px-Fronalpstock_big.jpg"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "zetaStore": 1,
+  "hubs": [
+    {
+      "id": "zeta.example.showcase",
+      "version": 2,
+      "title": {
+        "en": "parts",
+        "tr": "parçalar",
+        "fr": "éléments",
+        "de": "bausteine",
+        "es": "piezas",
+        "it": "elementi",
+        "pt": "peças"
+      },
+      "summary": {
+        "en": "every part a hub can have",
+        "tr": "bir hub'ın olabilecek her parçası",
+        "fr": "chaque élément qu'un hub peut avoir",
+        "de": "jeder baustein, den ein hub haben kann",
+        "es": "cada pieza que puede tener un hub",
+        "it": "ogni elemento che un hub può avere",
+        "pt": "cada peça que um hub pode ter"
+      },
+      "description": {
+        "en": "Lists, cards, inputs, sound, film, a calendar, a map and a chart, in four pages - a place to see what a hub document can do.",
+        "tr": "Listeler, kartlar, girdiler, ses, film, takvim, harita ve grafik, dört sayfada - bir hub belgesinin neler yapabildiğini görmek için.",
+        "fr": "Listes, cartes, saisies, son, film, calendrier, carte et graphique, en quatre pages - pour voir ce que peut faire un document de hub.",
+        "de": "Listen, Karten, Eingaben, Ton, Film, Kalender, Karte und Diagramm auf vier Seiten - um zu sehen, was ein Hub-Dokument kann.",
+        "es": "Listas, tarjetas, entradas, sonido, película, calendario, mapa y gráfico, en cuatro páginas: para ver lo que puede hacer un documento de hub.",
+        "it": "Elenchi, schede, input, suono, film, calendario, mappa e grafico, in quattro pagine: per vedere cosa sa fare un documento di hub.",
+        "pt": "Listas, cartões, entradas, som, filme, calendário, mapa e gráfico, em quatro páginas - para ver o que um documento de hub pode fazer."
+      },
+      "author": "Zeta",
+      "allow": [
+        "upload.wikimedia.org"
+      ],
+      "url": "https://serkantkn.github.io/Zeta/hubs/zeta.example.showcase.json",
+      "size": 16599,
+      "sha256": "1518dfa76d478347276c4bd6fe1eb9c2e992b0bd16eab89c2c052da04954a78f",
+      "signature": "MEYCIQDrxpbxdp43VWb2v5oFliST98RadralwMYnJsGXa6Q/EQIhAKkLrMzTcqR47qnPrtPBLWNu0h6b3tPIIDbDp6hqyLvS"
+    },
+    {
+      "id": "zeta.habits",
+      "version": 1,
+      "title": {
+        "en": "habits",
+        "tr": "alışkanlıklar",
+        "fr": "habitudes",
+        "de": "gewohnheiten",
+        "es": "hábitos",
+        "it": "abitudini",
+        "pt": "hábitos"
+      },
+      "summary": {
+        "en": "small things, every day",
+        "tr": "her gün küçük şeyler",
+        "fr": "de petites choses, chaque jour",
+        "de": "kleine dinge, jeden tag",
+        "es": "cosas pequeñas, cada día",
+        "it": "piccole cose, ogni giorno",
+        "pt": "pequenas coisas, todo dia"
+      },
+      "description": {
+        "en": "Tick what you did today; the tile counts what is left. Everything stays on your phone.",
+        "tr": "Bugün yaptıklarını işaretle; karo kalanları sayar. Her şey telefonunda kalır.",
+        "fr": "Cochez ce que vous avez fait aujourd'hui ; la vignette compte ce qui reste. Tout reste sur votre téléphone.",
+        "de": "Hake ab, was du heute getan hast; die Kachel zählt, was bleibt. Alles bleibt auf deinem Telefon.",
+        "es": "Marca lo que hiciste hoy; el mosaico cuenta lo que falta. Todo se queda en tu teléfono.",
+        "it": "Spunta ciò che hai fatto oggi; il riquadro conta ciò che manca. Tutto resta sul telefono.",
+        "pt": "Marque o que você fez hoje; o bloco conta o que falta. Tudo fica no seu telefone."
+      },
+      "author": "Zeta",
+      "allow": [],
+      "url": "https://serkantkn.github.io/Zeta/hubs/zeta.habits.json",
+      "size": 4670,
+      "sha256": "7efd433e8e1125207f2e284fb1a1a69c107ec858b5fa9aad9c70226a0df0f40d",
+      "signature": "MEQCIGJhaT3oohuM87or1sskag1COGPS5INrslwfKCsGOufDAiALMQ1Ng9Me2tTw/N3Aimr/cHgp1TYrWzYSdufoNlIzGA=="
+    }
+  ]
+}

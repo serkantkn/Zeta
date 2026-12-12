@@ -394,6 +394,10 @@ vermez. ZetaHubKit Apache 2.0 lisanslıdır ve [herkese açık depoda, `hubkit/`
 örnek bir hub [`hubkit/sample`](https://github.com/serkantkn/Zeta/tree/main/hubkit/sample)'da. Rehber:
 [Zeta için hub yaz](https://serkantkn.github.io/Zeta/gelistiriciler.html).
 
+### Hub mağazası
+
+Bir hub, uygulama yazmadan da yapılabilir: **hub belgesi**, Zeta'nın kendi parçalarıyla (listeler, ızgaralar, düğmeler, resimler, ses, harita, takvim) tarif edilen bir JSON dosyasıdır. Zeta onu kendi hub'ları gibi çizer. Ayarlar → hub'lar → diğer uygulamaların hub'ları altındaki **hub mağazası**ndaki her hub elle incelenip imzalanır. Mağaza, yüklemeden önce hub'ın hangi sitelere bağlandığını gösterir; hub da yalnızca o sitelere çıkabilir. Geliştirici modunda hub'lar ekrandaki **hub yapıcı** ile parça parça kurulur. Mağaza için bir hub önermek istersen [issue aç](https://github.com/serkantkn/Zeta/issues).
+
 ## İndirme, geri bildirim ve lisans
 
 Zeta'nın sürümleri bu depodan yayımlanır: [Releases](https://github.com/serkantkn/Zeta/releases). APK'yı
@@ -530,6 +534,7 @@ Start, messages, music and the TV all speak one language, and the phone link let
   buttons, the bar, a live tile) and Zeta draws it on phones and tablets, in Aura and in Mosaic, like one of its own.
   No code goes into Zeta, no hub is added without the person's say, and Zeta gives a hub none of their data.
   ZetaHubKit is Apache 2.0, in the public repository's [`hubkit/`](https://github.com/serkantkn/Zeta/tree/main/hubkit); guide: [write a hub for Zeta](https://serkantkn.github.io/Zeta/developers.html).
+- **Hub store.** A hub can also be made without an app: a **hub document** is a JSON file laid out from Zeta's own parts (lists, grids, buttons, pictures, sound, a map, a calendar), drawn like one of Zeta's hubs. Each hub in the **hub store** (settings → hubs → other apps' hubs) is checked and signed; before it is installed the store shows which sites it reaches, and it can reach no others. In developer mode the **hub builder** lays one out part by part. To put a hub forward, [open an issue](https://github.com/serkantkn/Zeta/issues).
 - **Privacy.** No server, and in the app no ads, no analytics, no account. Only weather, news, maps (tiles, a place searched for, what is nearby, a route preview), lyrics and search suggestions
   (and, with blocking on, a weekly blocklist download) ever leave the phone, and only when you use them. Four
   optional permissions do one thing each: precise location only shows the Wi-Fi network's name and, while the maps hub is open, where you are (the weather

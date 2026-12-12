@@ -54,11 +54,69 @@ object HubProtocol {
         const val SWITCH = "switch"
         /** A setting and its value: [Prop.TITLE], [Prop.VALUE]. */
         const val VALUE = "value"
+        /**
+         * A box to write in: [Prop.LABEL] while it is empty, [Prop.VALUE] the words in it. Sends
+         * [Event.TEXT] as the words change and, with [Prop.SUBMITS], [Event.SUBMIT] when they are sent.
+         */
+        const val TEXT_FIELD = "textField"
+
+        // Layout (PLATFORM.md 17.3, B)
+        /** Parts side by side ([Prop.DIRECTION] "row") or under one another, under a [Prop.TITLE]. */
+        const val GROUP = "group"
+        /** Cards in [Prop.COLUMNS] columns (twice as many on a tablet). */
+        const val GRID = "grid"
+        /** Cards in a row that scrolls sideways, under a [Prop.TITLE]. */
+        const val STRIP = "strip"
+        /** A picture with words under it: [Prop.IMAGE], [Prop.TITLE], [Prop.SUBTITLE], [Prop.COUNT], [Prop.WIDE]. */
+        const val CARD = "card"
+        /** One enormous number: [Prop.VALUE], with [Prop.LABEL] under it. */
+        const val BIG_NUMBER = "bigNumber"
+        /** A choice of short words in a row: [Prop.OPTIONS], [Prop.VALUE] the chosen; sends [Event.TEXT]. */
+        const val CHIPS = "chips"
+        /** A search box: as [TEXT_FIELD], drawn as a search. */
+        const val SEARCH = "search"
+        /** A letter heading a run of a list; touched, the letters to jump to: [Prop.TITLE]. */
+        const val LETTER = "letter"
+        /** How far something has gone: [Prop.VALUE] from 0 to 1, [Prop.TITLE]. */
+        const val PROGRESS = "progress"
+
+        // Input (C)
+        /** A box to write a message in, with a send glyph: as [TEXT_FIELD]. */
+        const val COMPOSER = "composer"
+        /** A number on a slider: [Prop.TITLE], [Prop.VALUE], [Prop.MIN], [Prop.MAX], [Prop.STEP]; sends [Event.NUMBER]. */
+        const val SLIDER = "slider"
+        /** One of a list, picked in a box that opens: [Prop.TITLE], [Prop.OPTIONS], [Prop.VALUE]; sends [Event.TEXT]. */
+        const val CHOICE = "choice"
+        /** A date: [Prop.TITLE], [Prop.VALUE] as yyyy-MM-dd; sends [Event.TEXT]. */
+        const val DATE = "date"
+        /** A time of day: [Prop.TITLE], [Prop.VALUE] as HH:mm; sends [Event.TEXT]. */
+        const val TIME = "time"
+
+        // Rich content (D)
+        /** A message in a conversation: [Prop.TEXT], [Prop.META], [Prop.MINE]. */
+        const val BUBBLE = "bubble"
+        /** Something to listen to: [Prop.URL] (https), [Prop.TITLE], [Prop.SUBTITLE]. */
+        const val AUDIO = "audio"
+        /** A picture across the page, opened whole when touched: [Prop.IMAGE], [Prop.CAPTION]. */
+        const val PHOTO = "photo"
+        /** Something to watch: [Prop.URL] (https), [Prop.IMAGE] before it plays, [Prop.TITLE]. */
+        const val VIDEO = "video"
+        /** A piece to read: [Prop.TITLE], [Prop.BYLINE], [Prop.IMAGE], [Prop.BODY] in paragraphs. */
+        const val ARTICLE = "article"
+        /** A month: [Prop.VALUE] the chosen day (yyyy-MM-dd), [Prop.DATA] the days marked; sends [Event.TEXT]. */
+        const val CALENDAR = "calendar"
+        /** A place: [Prop.LAT], [Prop.LON], [Prop.ZOOM], [Prop.TITLE]; touched, it opens in the maps hub. */
+        const val MAP = "map"
+        /** Numbers drawn: [Prop.KIND] "bar" or "line", [Prop.DATA] a list of {label, value}, [Prop.TITLE]. */
+        const val CHART = "chart"
 
         /** The kinds this version knows, with their own versions: what Zeta announces in [Host.COMPONENTS]. */
         val V1: Map<String, Int> = listOf(
             HUB, PAGE, TAKEOVER, SUB_PAGE, BAR, ACTION, MENU_ITEM, LIVE_TILE,
-            SECTION, ITEM, TEXT, BUTTON, EMPTY, NOTICE, LOADING, SWITCH, VALUE
+            SECTION, ITEM, TEXT, BUTTON, EMPTY, NOTICE, LOADING, SWITCH, VALUE, TEXT_FIELD,
+            GROUP, GRID, STRIP, CARD, BIG_NUMBER, CHIPS, SEARCH, LETTER, PROGRESS,
+            COMPOSER, SLIDER, CHOICE, DATE, TIME,
+            BUBBLE, AUDIO, PHOTO, VIDEO, ARTICLE, CALENDAR, MAP, CHART
         ).associateWith { 1 }
     }
 
@@ -90,6 +148,51 @@ object HubProtocol {
         const val OPENS = "opens"
         /** The image is a person or a round thing. */
         const val ROUND = "round"
+        /** A [Node.TEXT_FIELD]'s words are sent with the keyboard's send key. */
+        const val SUBMITS = "submits"
+        /** JSON: a list of {label, value} to choose from. */
+        const val OPTIONS = "options"
+        /** JSON: what a [Node.CHART] draws, or the days a [Node.CALENDAR] marks. */
+        const val DATA = "data"
+        /** Double. */
+        const val MIN = "min"
+        /** Double. */
+        const val MAX = "max"
+        /** Double. */
+        const val STEP = "step"
+        /** Int: how many lines a box to write in shows. */
+        const val LINES = "lines"
+        /** Int. */
+        const val COLUMNS = "columns"
+        /** "row" or "column". */
+        const val DIRECTION = "direction"
+        /** A card twice as wide. */
+        const val WIDE = "wide"
+        /** A message the person sent. */
+        const val MINE = "mine"
+        const val URL = "url"
+        const val CAPTION = "caption"
+        const val BODY = "body"
+        const val BYLINE = "byline"
+        /** Double. */
+        const val LAT = "lat"
+        /** Double. */
+        const val LON = "lon"
+        /** Double. */
+        const val ZOOM = "zoom"
+        const val KIND = "kind"
+        /** The line can be ticked: [CHECKED] says whether it is; touching it sends [Event.TOGGLE]. */
+        const val CHECKABLE = "checkable"
+        /** A page that is pulled down to be refreshed sends [Event.REFRESH]. */
+        const val REFRESHABLE = "refreshable"
+        /** The page is being refreshed. */
+        const val REFRESHING = "refreshing"
+        /** A picture (https) behind the whole hub. */
+        const val BACKGROUND = "background"
+        /** The key of the page the hub opens on. */
+        const val START_PAGE = "startPage"
+        /** A live tile's lines, which take turns (JSON list), and its picture. */
+        const val LINES_TURNING = "turning"
     }
 
     /** How a [Node.TEXT] reads. */
@@ -97,6 +200,10 @@ object HubProtocol {
         const val TITLE = "title"
         const val BODY = "body"
         const val CAPTION = "caption"
+        /** Words set large and light, as a page's own heading. */
+        const val HEADLINE = "headline"
+        /** Words set off, with the accent beside them. */
+        const val QUOTE = "quote"
     }
 
     /** The glyphs a command may have; Zeta draws them in its own set. */
@@ -153,6 +260,14 @@ object HubProtocol {
         const val INDEX = "index"
         /** Boolean: for [VISIBLE]. */
         const val SHOWN = "shown"
+        /** String: a [Node.TEXT_FIELD]'s words, for [TEXT]. */
+        const val VALUE = "value"
+        /** Double: for [NUMBER]. */
+        const val AMOUNT = "amount"
+        /** String: for [ANSWER], the question's [Command.ID]. */
+        const val ID = "id"
+        /** Boolean: for [ANSWER], whether the person said yes. */
+        const val YES = "yes"
 
         const val CLICK = "click"
         const val LONG_CLICK = "longClick"
@@ -164,6 +279,16 @@ object HubProtocol {
         const val BACK = "back"
         /** The hub came into view or went out of it. */
         const val VISIBLE = "visible"
+        /** A [Node.TEXT_FIELD]'s words changed ([VALUE]). */
+        const val TEXT = "text"
+        /** A [Node.TEXT_FIELD]'s words were sent. */
+        const val SUBMIT = "submit"
+        /** A slider moved ([AMOUNT]). */
+        const val NUMBER = "number"
+        /** A page was pulled down to be refreshed ([KEY] is the page's). */
+        const val REFRESH = "refresh"
+        /** The answer to a [Command.ASK]: [ID], [YES]. */
+        const val ANSWER = "answer"
     }
 
     /**
@@ -188,6 +313,13 @@ object HubProtocol {
         const val KIND = "kind"
         const val TEXT = "text"
         const val URL = "url"
+        const val TITLE = "title"
+        /** The words of the button that agrees. */
+        const val YES = "yes"
+        /** The words of the button that declines. */
+        const val NO = "no"
+        /** What the answer is sent back with. */
+        const val ID = "id"
 
         /** A short note at the top of the screen: [TEXT]. */
         const val TOAST = "toast"
@@ -197,5 +329,7 @@ object HubProtocol {
         const val SHARE = "share"
         /** Close the hub, as Back on its first page would. */
         const val CLOSE_HUB = "closeHub"
+        /** A question: [TITLE], [TEXT], [YES], [NO]; answered with [Event.ANSWER] and [ID]. */
+        const val ASK = "ask"
     }
 }

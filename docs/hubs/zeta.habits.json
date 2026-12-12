@@ -1,0 +1,58 @@
+{
+  "zetaHub": 1,
+  "id": "zeta.habits",
+  "version": 1,
+  "title": "@title",
+  "store": {
+    "author": "Zeta",
+    "summary": { "en": "small things, every day", "tr": "her gün küçük şeyler", "fr": "de petites choses, chaque jour", "de": "kleine dinge, jeden tag", "es": "cosas pequeñas, cada día", "it": "piccole cose, ogni giorno", "pt": "pequenas coisas, todo dia" },
+    "description": {
+      "en": "Tick what you did today; the tile counts what is left. Everything stays on your phone.",
+      "tr": "Bugün yaptıklarını işaretle; karo kalanları sayar. Her şey telefonunda kalır.",
+      "fr": "Cochez ce que vous avez fait aujourd'hui ; la vignette compte ce qui reste. Tout reste sur votre téléphone.",
+      "de": "Hake ab, was du heute getan hast; die Kachel zählt, was bleibt. Alles bleibt auf deinem Telefon.",
+      "es": "Marca lo que hiciste hoy; el mosaico cuenta lo que falta. Todo se queda en tu teléfono.",
+      "it": "Spunta ciò che hai fatto oggi; il riquadro conta ciò che manca. Tutto resta sul telefono.",
+      "pt": "Marque o que você fez hoje; o bloco conta o que falta. Tudo fica no seu telefone."
+    }
+  },
+  "strings": {
+    "en": { "title": "habits", "today": "today", "add": "add", "new": "a new habit", "left": "left today", "all_done": "all done today", "new_day": "new day", "remove": "remove", "streak": "days in a row" },
+    "tr": { "title": "alışkanlıklar", "today": "bugün", "add": "ekle", "new": "yeni bir alışkanlık", "left": "bugün kalan", "all_done": "bugün hepsi tamam", "new_day": "yeni gün", "remove": "kaldır", "streak": "gün üst üste" },
+    "fr": { "title": "habitudes", "today": "aujourd'hui", "add": "ajouter", "new": "une nouvelle habitude", "left": "restent aujourd'hui", "all_done": "tout est fait aujourd'hui", "new_day": "nouveau jour", "remove": "supprimer", "streak": "jours d'affilée" },
+    "de": { "title": "gewohnheiten", "today": "heute", "add": "hinzufügen", "new": "eine neue gewohnheit", "left": "heute offen", "all_done": "heute alles erledigt", "new_day": "neuer tag", "remove": "entfernen", "streak": "tage in folge" },
+    "es": { "title": "hábitos", "today": "hoy", "add": "añadir", "new": "un hábito nuevo", "left": "quedan hoy", "all_done": "todo hecho hoy", "new_day": "nuevo día", "remove": "quitar", "streak": "días seguidos" },
+    "it": { "title": "abitudini", "today": "oggi", "add": "aggiungi", "new": "una nuova abitudine", "left": "restano oggi", "all_done": "tutto fatto oggi", "new_day": "nuovo giorno", "remove": "rimuovi", "streak": "giorni di fila" },
+    "pt": { "title": "hábitos", "today": "hoje", "add": "adicionar", "new": "um hábito novo", "left": "faltam hoje", "all_done": "tudo feito hoje", "new_day": "novo dia", "remove": "remover", "streak": "dias seguidos" }
+  },
+  "state": {
+    "draft": "",
+    "day": "",
+    "habits": [ { "name": "💧", "done": false, "streak": 0 }, { "name": "🚶", "done": false, "streak": 0 }, { "name": "📖", "done": false, "streak": 0 } ]
+  },
+  "pages": [
+    {
+      "id": "today",
+      "title": "@today",
+      "content": [
+        { "type": "bigNumber", "id": "left", "value": "{countWhere(habits, 'done', false)}", "label": "@left", "when": "countWhere(habits, 'done', false) > 0" },
+        { "type": "text", "id": "done", "style": "headline", "text": "@all_done", "when": "!empty(habits) && countWhere(habits, 'done', false) == 0" },
+        { "type": "progress", "id": "bar", "value": "{if(empty(habits), 0, countWhere(habits, 'done', true) / size(habits))}" },
+        {
+          "type": "item", "id": "habit", "each": "habits", "as": "h", "title": "{h.name}", "subtitle": "{h.streak} @streak", "checked": "{h.done}",
+          "onChange": [ { "if": "checked", "then": [ { "set": "h.streak", "to": "{h.streak + 1}" } ], "else": [ { "set": "h.streak", "to": "{max(h.streak - 1, 0)}" } ] } ],
+          "menu": [ { "label": "@remove", "do": [ { "remove": "h" } ] } ]
+        },
+        { "type": "composer", "id": "new", "label": "@new", "value": "{draft}",
+          "onSubmit": [ { "if": "trim(draft) != ''", "then": [ { "add": "habits", "item": { "name": "{trim(draft)}", "done": false, "streak": 0 } }, { "set": "draft", "to": "" } ] } ] }
+      ]
+    }
+  ],
+  "bar": {
+    "actions": [ { "label": "@new_day", "icon": "refresh", "do": [ { "run": "newDay" } ] } ]
+  },
+  "actions": {
+    "newDay": [ { "set": "day", "to": "{today()}" }, { "set": "habits", "to": "{setAll(habits, 'done', false)}" } ]
+  },
+  "tile": { "count": "{countWhere(habits, 'done', false)}", "line": "{countWhere(habits, 'done', false)} @left" }
+}

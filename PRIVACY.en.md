@@ -1,6 +1,6 @@
 # Zeta — Privacy Policy
 
-Last updated: 10 December 2026 · Version 1.18
+Last updated: 12 December 2026 · Version 1.19
 
 ## In short
 
@@ -11,7 +11,7 @@ stays on your phone.
 
 The only things that leave are the smallest pieces needed to do something you asked for:
 approximate location for the weather, the part of the map you look at, the place you search for and the two ends of a route you ask for, a track name for lyrics, what you type for search
-suggestions, the topics and sites you chose for the news; if you want, the question whether a newer version is out. Each one is listed below.
+suggestions, the topics and sites you chose for the news, the hubs you get from the hub store and what a hub you added asks of the sites it names; if you want, the question whether a newer version is out. Each one is listed below.
 
 ## What stays on the phone
 
@@ -75,6 +75,9 @@ so; tapping it opens the version's page on GitHub, and the app downloads and ins
 Your answer is not backed up, so a new phone asks again; it is switched on and off in settings → about,
 and switching it off forgets the version found. Zeta installed from Google Play never does this; Play
 updates it.
+
+**Hub store and hubs added to Zeta — serkantkn.github.io (GitHub), and the sites each hub names**
+Only while the hub store is open (settings → hubs) is its list of hubs fetched from the site, and a hub you install is downloaded from the same site; before it is kept, Zeta checks that it is the very file the list names and that it carries the store's signature. These requests carry no identity and no device number, and their browser name is just "Zeta"; GitHub sees the IP address and time, as for the new version check. A hub added from the store or from a file is a page Zeta draws. It can reach only the sites written in its own list of allowed addresses, which the store shows on the hub's page before you install it, over https and without cookies; the pictures, sound and film it shows come only from those sites too. What it sends them is what that hub is for, such as what you type into its search. Zeta gives hubs none of your contacts, messages, files or location. What a hub keeps stays on the phone, in the app's own folder, and goes when the hub is removed. What those sites do with the requests is up to their own terms.
 
 **Email — the servers you enter**
 The app connects straight to your IMAP/SMTP server. Nothing sits in between, and there is no
