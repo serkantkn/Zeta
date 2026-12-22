@@ -244,7 +244,8 @@ Hub'lar da Panorama düzenindedir: başlıklar solda, açılan şey yanındaki b
 
 Android TV ve Google TV'de Zeta kumandayla kullanılır. Televizyonda işe yarayan
 hub'lar oradadır: müzik + videolar (oynatıcısıyla), fotoğraflar, hava durumu, haberler, saat, dosyalar ve ayarlar;
-telefon, mesajlar, kişiler, kamera gibi telefona özgü olanlar gösterilmez. Ayarlar → görünüm → TV tasarımı'ndan dört
+telefon, mesajlar, kişiler, kamera gibi telefona özgü olanlar gösterilmez. İlk açılışta kısa bir tur dili ve
+tasarımı sorar, kumandanın tuşlarını denetir. Ayarlar → görünüm → TV tasarımı'ndan dört
 tasarımdan biri seçilir, ana ekran ve bütün hub'lar onunla değişir:
 
 - **Konsol.** Bir oyun konsolu panosu: koyudan açığa inen gri zemin,
@@ -308,7 +309,9 @@ Eşlenen telefon televizyonun kumandası da olur (yön tuşları, OK, geri, ana 
 seçili arama kutusuna gelir), paylaş menüsündeki "TV'de aç" bir bağlantıyı (YouTube bağlantısı YouTube'da)
 ya da bir fotoğrafı televizyonda açar.
 
-**Televizyonda ayrıca:** arama kutularında yukarı tuşu televizyonun sesli aramasını açar; kaynaklar (HDMI, anten)
+**Televizyonda ayrıca:** dört tasarımda da tek bir arama uygulamaları, hub'ları, şarkıları, albümleri ve videoları
+birlikte bulur (Konsol'da ana sayfanın solunda, Salon'da Görevler şeridinde, Aura'da listede ve listenin solunda,
+Vitrin'de alttaki çubukta); arama kutularında yukarı tuşu televizyonun sesli aramasını açar; kaynaklar (HDMI, anten)
 karo olarak durur; rehberde uyku zamanlayıcısı ve hızlı ayarlar var; çocuk kilidi seçilen uygulamaları, kaynakları
 ve ayarları 4 haneli bir PIN'in arkasına koyar; istenmeyen uygulamalar başlangıç ekranından gizlenebilir.
 
@@ -352,7 +355,7 @@ Mozaik'in ayarlar dili: pivot başlıklar, ince kaydırıcılar, köşeli anahta
 - Zeta'nın bilgi yazıları ("kopyalandı", "bunu açacak uygulama yok") ekranın altında değil, üstteki kendi çubuğunda.
   İstersen *(Pro)* diğer uygulamaların bilgi yazıları (toast) da orada çıkar: ayarlar → bildirimler; kapalı gelir, bir kez
   sistem erişimi ister. Açıkken Android'inkiler gizlenir, o yüzden Zeta'yı kaldırmadan önce kapat
-- Türkçe, İngilizce, Fransızca, Almanca, İspanyolca, İtalyanca, Brezilya Portekizcesi, Endonezce ve Lehçe (klavye de: tanıdık on tuşlu düzen; Türkçede ç, ğ, ı, ö, ş, ü basılı tutunca gelir, düz yazılınca da otomatik düzeltme koyar; Fransızca AZERTY, Almanca QWERTZ, İspanyolca ñ, Portekizce ç ile, Lehçe harfler basılı tutunca; istenen dil PC düzeniyle de yazılır: o dilin bilgisayar klavyesindeki gibi rakam satırı, harf tuşları ve noktalama tuşlarıyla, shift tuşun üstündekini yazar)
+- Türkçe, İngilizce, Fransızca, Almanca, İspanyolca, İtalyanca, Brezilya Portekizcesi, Endonezce ve Lehçe (klavye de: Türkçe harfler düz yazılsa da otomatik düzeltme yerine koyar; Fransızca AZERTY, Almanca QWERTZ, İspanyolca ñ, Portekizce ç ile, Lehçe harfler basılı tutunca; istenen dil PC düzeniyle de yazılır: o dilin bilgisayar klavyesindeki gibi rakam satırı, harf tuşları ve noktalama tuşlarıyla, shift tuşun üstündekini yazar)
 - Mobil şebekeden hem arama hem SMS yapamayan tablette telefon ve mesajlar hub'ları listelenmez
 - Bölünmüş ekran: tablette dört parmakla sağa, telefonda iki parmakla yukarı çekince
 
@@ -483,7 +486,8 @@ Start, messages, music and the TV all speak one language, and the phone link let
   below — apps under their letters in columns, scrolling sideways, ordered by name, install date or use, with
   the app bar on a hold. The social hub is a tab of the action center; with the action center off, pulling the board past its first group opens it.
 - **Television.** On Android TV and Google TV the launcher is worked with the remote, with the hubs that make
-  sense on a TV: music + videos with the player, pictures, weather, news, clock, files and settings. Four designs,
+  sense on a TV: music + videos with the player, pictures, weather, news, clock, files and settings. A short tour on
+  the first run asks for the language and the design and lets you try the remote's keys. Four designs,
   chosen in settings → look → TV design, Start and every hub with them: **Console**, a games
   console's dashboard - a grey ground, lower-case sections along the top, blocks of
   green tiles, the one the remote is on lifted, the neighbours peeking in at the edges, the button legend at the
