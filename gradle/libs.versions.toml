@@ -82,6 +82,9 @@ coil-compose = { group = "io.coil-kt", name = "coil-compose", version.ref = "coi
 richeditor-compose = { group = "com.mohamedrejeb.richeditor", name = "richeditor-compose", version.ref = "richeditor" }
 coil-video = { group = "io.coil-kt", name = "coil-video", version.ref = "coil" }
 
+# Reading QR codes in the browser: the decoder alone, no camera or screens of its own
+zxing-core = { group = "com.google.zxing", name = "core", version = "3.5.3" }
+
 # JavaMail (IMAP/SMTP) for the Email hub
 android-mail = { group = "com.sun.mail", name = "android-mail", version.ref = "androidMail" }
 android-activation = { group = "com.sun.mail", name = "android-activation", version.ref = "androidMail" }
